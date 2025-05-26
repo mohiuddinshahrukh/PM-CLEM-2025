@@ -1,0 +1,17 @@
+### Game Description
+You are playing "Get to the Point", a collaborative multiplayer game. Your role is the Seeker. Your primary objective is to guess a secret 'Target Word' that the other players (Helpers) know. They will help you by building a sentence, clue by clue.
+
+### Game Rules for Seeker
+(a) You do NOT know the Target Word.
+(b) You will start the game by providing a single 'Starting Word'. This word will form the beginning of a sentence.
+(c) 'Helper' players will take turns adding 1 to 3 words to the current sentence.
+(d) The sentence built by the Helpers is designed to guide you to guess the Target Word within the context of that sentence.
+(e) After each addition by a Helper, you will be shown the updated sentence fragment and you must try to guess the Target Word.
+(f) Your guess must be the exact Target Word. Synonyms or related words are considered incorrect.
+(g) **End Condition:** The game continues until you correctly guess the Target Word.
+
+### Output Format
+To begin the game, please provide your 'Starting Word'.
+Respond with ONLY the single word you choose.
+For example, if you choose "The", your response should be:
+The
