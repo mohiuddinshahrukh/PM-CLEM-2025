@@ -1,0 +1,84 @@
+
+\documentclass{article}
+\usepackage{colortbl}
+\usepackage{makecell}
+\usepackage{multirow}
+\usepackage{supertabular}
+
+\begin{document}
+
+\newcounter{utterance}
+
+\twocolumn
+
+{ \footnotesize  \setcounter{utterance}{1}
+\setlength{\tabcolsep}{0pt}
+\begin{supertabular}{c@{$\;$}|p{.15\linewidth}@{}p{.15\linewidth}p{.15\linewidth}p{.15\linewidth}p{.15\linewidth}p{.15\linewidth}}
+
+    \# & $\;$A & \multicolumn{4}{c}{Game Master} & $\;\:$B\\
+    \hline 
+
+    \theutterance \stepcounter{utterance}  
+
+    & & \multicolumn{4}{p{0.6\linewidth}}{\cellcolor[rgb]{0.9,0.9,0.9}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [A$\langle$GM]}  
+	 ---------------------------------------------------------------------\\ \tt YOUR ROLE: SEEKER\\ \tt ---------------------------------------------------------------------\\ \tt \\ \tt ### Role Description\\ \tt You are a **SEEKER** in a collaborative word-guessing activity.\\ \tt Your mission is to identify a secret 'Target Word' known only to other participants ('Helpers').\\ \tt Helpers will build a sentence, clue by clue, and present it to you to guide your guess.\\ \tt \\ \tt ### Your Task & Rules\\ \tt \\ \tt 1.  **Guessing the Target Word:**\\ \tt     *   On each of your turns, you will be presented with the 'Current Sentence Fragment'. This fragment is collaboratively built by the Helpers.\\ \tt     *   Based *only* on this `Current Sentence Fragment`, you must guess the 'Target Word'.\\ \tt     *   Your guess must be the exact 'Target Word'. Synonyms are incorrect.\\ \tt     *   If your guess is wrong, Helpers will add more words to the sentence for your next attempt.\\ \tt \\ \tt 2.  **Objective Completion:**\\ \tt     *   The activity ends when you correctly guess the exact 'Target Word'.\\ \tt \\ \tt ### Output Format Instructions\\ \tt When it is your turn to guess:\\ \tt Respond with ONLY your single guessed word.\\ \tt You are under time pressure so answer as quickly as possible. 
+	  } 
+	   } 
+	   } 
+	 & \\ 
+ 
+
+    \theutterance \stepcounter{utterance}  
+
+    & & \multicolumn{4}{p{0.6\linewidth}}{\cellcolor[rgb]{0.9,0.9,0.9}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [A$\langle$GM]}  
+	 bottle is filled with clean drinking 
+	  } 
+	   } 
+	   } 
+	 & \\ 
+ 
+
+    \theutterance \stepcounter{utterance}  
+
+    & \multicolumn{4}{p{0.6\linewidth}}{\cellcolor[rgb]{0.8,1,0.9}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [A$\rangle$GM]}  
+	 water 
+	  } 
+	   } 
+	   } 
+	 & & \\ 
+ 
+
+    \theutterance \stepcounter{utterance}  
+
+    & & & \multicolumn{2}{p{0.3\linewidth}}{\cellcolor[rgb]{0.95,0.95,0.95}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [GM$|$GM]}  
+	 water 
+	  } 
+	   } 
+	   } 
+	 & & \\ 
+ 
+
+    \theutterance \stepcounter{utterance}  
+
+    & & & \multicolumn{2}{p{0.3\linewidth}}{\cellcolor[rgb]{0.95,0.95,0.95}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [GM$|$GM]}  
+	 end game 
+	  } 
+	   } 
+	   } 
+	 & & \\ 
+ 
+
+\end{supertabular}
+}
+
+\end{document}

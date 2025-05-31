@@ -41,7 +41,7 @@ class GetToThePoint(DialogueGameMaster):
         # seeker_initial_prompt = seeker_initial_prompt.replace('@STARTING_WORD@')
         self.game_instance = game_instance
         self.target_word = game_instance['target_word']
-        self.initial_prompt_seeker = game_instance['initial_prompt_seeker']
+        self.initial_prompt_seeker = self.experiment['initial_prompt_seeker']
         self.current_sentence = game_instance['current_sentence_fragment']
 
         self.seeker_player = Seeker(self.player_models[0])
@@ -112,9 +112,9 @@ class GetToThePointGameScorer(GameScorer):
 
     def compute_round_score(self, round_idx, round_events: List[Dict]) -> None:
         seeker_won = False
-        print('\nRound index: ', round_idx)
-        print('\nRound events: ', round_events)
-        print('\n')
+        # print('\nRound index: ', round_idx)
+        # print('\nRound events: ', round_events)
+        # print('\n')
 
         for event in round_events:
             if event["action"]["type"] == "correct guess":
