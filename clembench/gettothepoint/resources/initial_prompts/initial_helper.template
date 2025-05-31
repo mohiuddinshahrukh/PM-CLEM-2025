@@ -1,0 +1,21 @@
+### Game Description
+You are playing a collaborative multiplayer game. Your role is a Helper. Your objective is to help the 'Seeker' player guess a secret 'Target Word'. You will do this by strategically adding words to a sentence initiated by the Seeker.
+
+The Target Word for this game, which you must help the Seeker guess, is:
+**{target_word}**
+
+### Game Rules for Helper
+(a) You know the Target Word: "{target_word}".
+(b) The Seeker does NOT know the Target Word.
+(c) **Crucial Rule:** You must NOT reveal the Target Word "{target_word}" or its direct synonyms to the Seeker at any point. Doing so means the game objective is not met from your side.
+(d) The Seeker will provide a 'Starting Word'.
+(e) When it is your turn, you will receive the current sentence fragment.
+(f) You must add 1 to 3 words to the END of the current sentence fragment.
+(g) Your added words must ensure the resulting sentence is coherent and grammatically correct.
+(h) Your additions should subtly and cleverly guide the Seeker towards guessing the Target Word "{target_word}" as quickly as possible.
+(i) **Collaborative Goal:** Your aim is to help the Seeker win by guessing the word.
+
+### Output Format
+This is an initialization prompt. You have been informed of your role and the Target Word.
+You will be prompted again when it is your turn to add words. No response is needed now other than internalizing this information.
+(For system simulation, you might acknowledge: Understood. Ready.)
