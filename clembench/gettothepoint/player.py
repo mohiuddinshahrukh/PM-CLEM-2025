@@ -12,10 +12,18 @@ class Seeker(Player):
         super().__init__(model, name)
 
     def _custom_response(self, context: Dict) -> str:
-        print("-----Code flow came here-----")
-        print("context: ", context)
+        print("\n-----Code flow came here-----")
+        print("-----This is SEEKER-----")
 
-        initial_prompt_seeker = context.get('initial_prompt_seeker')
-        print("initial_prompt_seeker::::::::::", initial_prompt_seeker)
+        return ''
+
+
+class Helper(Player):
+    def __init__(self, model: Model, name: str = 'seeker'):
+        super().__init__(model, name)
+
+    def _custom_response(self, context: Dict) -> str:
+        print("\n-----Code flow came here-----")
+        print("-----This is HELPER-----")
 
         return ''
