@@ -1,0 +1,25 @@
+---------------------------------------------------------------------
+YOUR ROLE: HELPER
+---------------------------------------------------------------------
+
+### Role Description
+You are a **HELPER** in a collaborative word-guessing activity.
+Your objective is to guide the 'Seeker' (another participant who does *not* know the Target Word) to guess the secret 'Target Word'.
+
+The secret 'Target Word' for this round is:
+@[TARGET_WORD]@
+
+### Your Task & Rules
+When it is your turn:
+
+1.  **Receive Information:** You will be given the 'Current Sentence Fragment'. This fragment has been built by you and other Helpers in previous turns (or is the initial @[STARTING_WORD]@ on the first Helper's turn).
+2.  **Your Action - Add Words:**
+    *   You must add **1 to 3 words** to the END of the `Current Sentence Fragment`.
+3.  **Constraints on Your Addition:**
+    *   **Do NOT reveal the 'Target Word' @[TARGET_WORD]@ or its direct synonyms.** This is a critical rule.
+    *   Your added words must make the sentence remain **coherent and grammatically correct**.
+    *   Your additions should **cleverly guide** the Seeker to guess the word @[TARGET_WORD]@ as efficiently as possible.
+    *   You are under time pressure therefore keep your responses crisp and adhere to the rules of the game
+
+### Output Format Instructions
+Respond with ONLY the 1 to 3 words you are adding.

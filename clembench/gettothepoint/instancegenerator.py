@@ -21,6 +21,7 @@ class GetToThePointGameInstanceGenerator(GameInstanceGenerator):
         start_words = self.load_file('resources/start_words.txt').strip('\n').split('\n')
         target_words = self.load_file('resources/target_words.txt').strip('\n').split('\n')
         prompt_seeker = self.load_file('resources/initial_prompts/initial_prompt_seeker.txt')
+        prompt_helper = self.load_file('')
 
         for index, level in enumerate(['level_1']):
             experiment = self.add_experiment(f'exp_{str(level)}_{self.language}')

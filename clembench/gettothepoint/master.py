@@ -37,8 +37,7 @@ class GetToThePoint(DialogueGameMaster):
         super().__init__(game_name, game_path, experiment, player_models)
 
     def _on_setup(self, **game_instance):
-        # seeker_initial_prompt = self.experiment['initial_prompt_seeker']
-        # seeker_initial_prompt = seeker_initial_prompt.replace('@STARTING_WORD@')
+
         self.game_instance = game_instance
         self.target_word = game_instance['target_word']
         self.initial_prompt_seeker = self.experiment['initial_prompt_seeker']
