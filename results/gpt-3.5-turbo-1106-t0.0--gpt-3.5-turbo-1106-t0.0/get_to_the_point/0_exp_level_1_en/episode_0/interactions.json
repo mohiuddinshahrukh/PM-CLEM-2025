@@ -1,0 +1,83 @@
+{
+    "meta": {
+        "game_name": "get_to_the_point",
+        "experiment_name": "exp_level_1_en",
+        "game_id": 0,
+        "dialogue_pair": "gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0",
+        "clem_version": "3.1.0"
+    },
+    "players": {
+        "GM": {
+            "game_role": "Game Master",
+            "model_name": "programmatic"
+        },
+        "Player 1": {
+            "game_role": "Seeker",
+            "model_name": "gpt-3.5-turbo-1106"
+        }
+    },
+    "turns": [
+        [
+            {
+                "from": "GM",
+                "to": "Player 1",
+                "timestamp": "2025-05-31T01:50:24.555188",
+                "action": {
+                    "type": "send message",
+                    "content": "---------------------------------------------------------------------\nYOUR ROLE: SEEKER\n---------------------------------------------------------------------\n\n### Role Description\nYou are a **SEEKER** in a collaborative word-guessing activity.\nYour mission is to identify a secret 'Target Word' known only to other participants ('Helpers').\nHelpers will build a sentence, clue by clue, and present it to you to guide your guess.\n\n### Your Task & Rules\n\n1.  **Guessing the Target Word:**\n    *   On each of your turns, you will be presented with the 'Current Sentence Fragment'. This fragment is collaboratively built by the Helpers.\n    *   Based *only* on this `Current Sentence Fragment`, you must guess the 'Target Word'.\n    *   Your guess must be the exact 'Target Word'. Synonyms are incorrect.\n    *   If your guess is wrong, Helpers will add more words to the sentence for your next attempt.\n\n2.  **Objective Completion:**\n    *   The activity ends when you correctly guess the exact 'Target Word'.\n\n### Output Format Instructions\nWhen it is your turn to guess:\nRespond with ONLY your single guessed word.\nYou are under time pressure so answer as quickly as possible.",
+                    "label": "initial prompt"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "Player 1",
+                "timestamp": "2025-05-31T01:50:24.555188",
+                "action": {
+                    "type": "send message",
+                    "content": "police loves catching",
+                    "label": "context"
+                }
+            },
+            {
+                "from": "Player 1",
+                "to": "GM",
+                "timestamp": "2025-05-31T01:50:25.291387",
+                "action": {
+                    "type": "get message",
+                    "content": "criminals",
+                    "label": "response"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "GM",
+                "timestamp": "2025-05-31T01:50:25.291387",
+                "action": {
+                    "type": "valid guess",
+                    "content": "criminals"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "GM",
+                "timestamp": "2025-05-31T01:50:25.291387",
+                "action": {
+                    "type": "correct guess",
+                    "content": "end game"
+                }
+            }
+        ]
+    ],
+    "Aborted": 0,
+    "Lose": 0,
+    "Success": 1,
+    "Request Count": [
+        1
+    ],
+    "Violated Request Count": [
+        0
+    ],
+    "Parsed Request Count": [
+        1
+    ]
+}
