@@ -1,0 +1,118 @@
+,game,model,experiment,episode,metric,value
+0,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_0,Request Count,4.0
+1,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_0,Parsed Request Count,4.0
+2,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_0,Violated Request Count,0.0
+3,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_0,Request Success Ratio,1.0
+4,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_0,Aborted,0.0
+5,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_0,Lose,0.0
+6,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_0,Success,1.0
+7,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_0,Main Score,50.0
+8,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_1,Request Count,2.0
+9,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_1,Parsed Request Count,2.0
+10,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_1,Violated Request Count,0.0
+11,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_1,Request Success Ratio,1.0
+12,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_1,Aborted,0.0
+13,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_1,Lose,0.0
+14,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_1,Success,1.0
+15,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_1,Main Score,100.0
+16,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_2,Request Count,2.0
+17,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_2,Parsed Request Count,2.0
+18,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_2,Violated Request Count,0.0
+19,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_2,Request Success Ratio,1.0
+20,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_2,Aborted,0.0
+21,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_2,Lose,1.0
+22,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_2,Success,0.0
+23,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_2,Main Score,0.0
+24,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_3,Request Count,3.0
+25,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_3,Parsed Request Count,3.0
+26,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_3,Violated Request Count,0.0
+27,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_3,Request Success Ratio,1.0
+28,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_3,Aborted,0.0
+29,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_3,Lose,1.0
+30,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_3,Success,0.0
+31,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_3,Main Score,0.0
+32,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_4,Request Count,3.0
+33,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_4,Parsed Request Count,3.0
+34,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_4,Violated Request Count,0.0
+35,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_4,Request Success Ratio,1.0
+36,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_4,Aborted,0.0
+37,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_4,Lose,1.0
+38,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_4,Success,0.0
+39,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_4,Main Score,0.0
+40,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_5,Request Count,4.0
+41,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_5,Parsed Request Count,4.0
+42,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_5,Violated Request Count,0.0
+43,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_5,Request Success Ratio,1.0
+44,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_5,Aborted,0.0
+45,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_5,Lose,0.0
+46,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_5,Success,1.0
+47,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_5,Main Score,50.0
+48,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_6,Request Count,5.0
+49,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_6,Parsed Request Count,5.0
+50,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_6,Violated Request Count,0.0
+51,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_6,Request Success Ratio,1.0
+52,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_6,Aborted,0.0
+53,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_6,Lose,1.0
+54,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_6,Success,0.0
+55,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_6,Main Score,0.0
+56,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_0,Request Count,1.0
+57,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_0,Parsed Request Count,1.0
+58,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_0,Violated Request Count,0.0
+59,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_0,Request Success Ratio,1.0
+60,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_0,Aborted,0.0
+61,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_0,Lose,1.0
+62,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_0,Success,0.0
+63,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_0,Main Score,0.0
+64,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_1,Request Count,2.0
+65,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_1,Parsed Request Count,2.0
+66,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_1,Violated Request Count,0.0
+67,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_1,Request Success Ratio,1.0
+68,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_1,Aborted,0.0
+69,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_1,Lose,0.0
+70,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_1,Success,1.0
+71,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_1,Main Score,100.0
+72,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_0,Request Count,2.0
+73,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_0,Parsed Request Count,2.0
+74,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_0,Violated Request Count,0.0
+75,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_0,Request Success Ratio,1.0
+76,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_0,Aborted,0.0
+77,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_0,Lose,0.0
+78,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_0,Success,1.0
+79,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_0,Main Score,100.0
+80,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_1,Request Count,4.0
+81,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_1,Parsed Request Count,4.0
+82,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_1,Violated Request Count,0.0
+83,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_1,Request Success Ratio,1.0
+84,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_1,Aborted,0.0
+85,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_1,Lose,0.0
+86,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_1,Success,1.0
+87,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_1,Main Score,50.0
+88,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_0,Request Count,6.0
+89,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_0,Parsed Request Count,6.0
+90,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_0,Violated Request Count,0.0
+91,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_0,Request Success Ratio,1.0
+92,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_0,Aborted,0.0
+93,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_0,Lose,1.0
+94,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_0,Success,0.0
+95,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_0,Main Score,0.0
+96,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_1,Request Count,1.0
+97,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_1,Parsed Request Count,1.0
+98,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_1,Violated Request Count,0.0
+99,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_1,Request Success Ratio,1.0
+100,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_1,Aborted,0.0
+101,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_1,Lose,1.0
+102,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_1,Success,0.0
+103,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_1,Main Score,0.0
+104,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_0,Played,1.0
+105,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_1,Played,1.0
+106,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_2,Played,1.0
+107,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_3,Played,1.0
+108,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_4,Played,1.0
+109,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_5,Played,1.0
+110,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_1_en,episode_6,Played,1.0
+111,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_0,Played,1.0
+112,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_high_en,episode_1,Played,1.0
+113,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_0,Played,1.0
+114,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,1_medium_en,episode_1,Played,1.0
+115,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_0,Played,1.0
+116,taboo,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,2_low_en,episode_1,Played,1.0
