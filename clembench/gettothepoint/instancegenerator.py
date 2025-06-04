@@ -1,7 +1,6 @@
 import os
 import random
 import logging
-
 from clemcore.clemgame import GameInstanceGenerator
 
 logger = logging.getLogger(__name__)
