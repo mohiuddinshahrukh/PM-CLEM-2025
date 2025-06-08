@@ -21,5 +21,3 @@ When it is your turn:
 
 Output Format Instructions:
 Respond with ONLY the 1 to 3 words you are adding.
-Respond with the tag format, "tag": **CLUE** + your addition to the current sentence. 
-e.g. CLUE: current_sentence_fragment + your addition

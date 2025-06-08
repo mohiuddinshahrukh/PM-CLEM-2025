@@ -1,5 +1,5 @@
 {
-  "n_instances": 10,
+  "n_instances": 3,
   "n_experiments": 3,
   "n_guesses": 1,
   "language": "english",
@@ -9,5 +9,6 @@
     "level_2",
     "level_3"
   ],
+  "range_of_word_additions": 3,
   "random_seed_value": 73128361
 }

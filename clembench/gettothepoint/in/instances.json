@@ -5,67 +5,25 @@
       "game_instances": [
         {
           "game_id": 0,
-          "starting_word": "link",
-          "target_word": "lab",
-          "current_sentence_fragment": "link"
+          "starting_word": "stock",
+          "target_word": "adopt",
+          "current_sentence_fragment": "stock"
         },
         {
           "game_id": 1,
-          "starting_word": "membership",
-          "target_word": "never",
-          "current_sentence_fragment": "membership"
+          "starting_word": "system",
+          "target_word": "wear",
+          "current_sentence_fragment": "system"
         },
         {
           "game_id": 2,
-          "starting_word": "alternative",
-          "target_word": "school",
-          "current_sentence_fragment": "alternative"
-        },
-        {
-          "game_id": 3,
-          "starting_word": "originally",
-          "target_word": "big",
-          "current_sentence_fragment": "originally"
-        },
-        {
-          "game_id": 4,
-          "starting_word": "cut",
-          "target_word": "participant",
-          "current_sentence_fragment": "cut"
-        },
-        {
-          "game_id": 5,
-          "starting_word": "small",
-          "target_word": "john",
-          "current_sentence_fragment": "small"
-        },
-        {
-          "game_id": 6,
-          "starting_word": "lady",
-          "target_word": "term",
-          "current_sentence_fragment": "lady"
-        },
-        {
-          "game_id": 7,
-          "starting_word": "land",
-          "target_word": "physical",
-          "current_sentence_fragment": "land"
-        },
-        {
-          "game_id": 8,
-          "starting_word": "mr",
-          "target_word": "topic",
-          "current_sentence_fragment": "mr"
-        },
-        {
-          "game_id": 9,
-          "starting_word": "comparison",
-          "target_word": "protocol",
-          "current_sentence_fragment": "comparison"
+          "starting_word": "headline",
+          "target_word": "stress",
+          "current_sentence_fragment": "headline"
         }
       ],
-      "initial_prompt_seeker": "YOUR ROLE: SEEKER\n\nRole Description\nYou are a **SEEKER** in a collaborative word-guessing activity.\nYour mission is to identify a secret 'Target Word' known only to other participants ('Helpers').\nHelpers will build a sentence, clue by clue, and present it to you to guide your guess.\n\nYour Task & Rules:\n\n1.  **Guessing the Target Word:**\n    *   On each of your turns, you will be presented with the 'Current Sentence Fragment'. This fragment is collaboratively built by the Helpers.\n    *   Based *only* on this `Current Sentence Fragment`, you must guess the 'Target Word'.\n    *   Your guess must be the exact 'Target Word'. Synonyms are incorrect.\n    *   If your guess is wrong, Helpers will add more words to the sentence for your next attempt.\n\n2.  **Objective Completion:**\n    *   The activity ends when you correctly guess the exact 'Target Word'.\n\nOutput Format Instructions\nWhen it is your turn to guess:\nRespond with ONLY your single guessed word.\nrespond with the following format \"tag\": guess word. e.g. GUESS: GUESS WORD\nYou are under time pressure so answer as quickly as possible.",
-      "initial_prompt_helper": "YOUR ROLE: HELPER\n\nRole Description:\nYou are a **HELPER** in a collaborative word-guessing activity.\nYour objective is to guide the 'Seeker' (another participant who does *not* know the Target Word) to guess the secret 'Target Word'.\n\nThe secret 'Target Word' for this round is:\n@[TARGET_WORD]@\n\nYour Task & Rules:\nWhen it is your turn:\n\n1.  **Receive Information:** You will be given the 'Current Sentence Fragment'. This fragment has been built by you and other Helpers in previous turns (or is the initial @[STARTING_WORD]@ on the first Helper's turn).\n2.  **Your Action - Add Words:**\n    *   You must add **1 to 3 words** to the END of the `Current Sentence Fragment`.\n3.  **Constraints on Your Addition:**\n    *   **Do NOT reveal the 'Target Word' @[TARGET_WORD]@ or its direct synonyms.** This is a critical rule.\n    *   Your added words must make the sentence remain **coherent and grammatically correct**.\n    *   Your additions should **cleverly guide** the Seeker to guess the word @[TARGET_WORD]@ as efficiently as possible.\n    *   You are under time pressure therefore keep your responses crisp and adhere to the rules of the game\n\nOutput Format Instructions:\nRespond with ONLY the 1 to 3 words you are adding.\nRespond with the tag format, \"tag\": **CLUE** + your addition to the current sentence. \ne.g. CLUE: current_sentence_fragment + your addition",
+      "initial_prompt_seeker": "YOUR ROLE: SEEKER\n\nRole Description\nYou are a **SEEKER** in a collaborative word-guessing activity.\nYour mission is to identify a secret 'Target Word' known only to other participants ('Helpers').\nHelpers will build a sentence, clue by clue, and present it to you to guide your guess.\n\nYour Task & Rules:\n\n1.  **Guessing the Target Word:**\n    *   On each of your turns, you will be presented with the 'Current Sentence Fragment'. This fragment is collaboratively built by the Helpers.\n    *   Based *only* on this `Current Sentence Fragment`, you must guess the 'Target Word'.\n    *   Your guess must be the exact 'Target Word'. Synonyms are incorrect.\n    *   If your guess is wrong, Helpers will add more words to the sentence for your next attempt.\n\n2.  **Objective Completion:**\n    *   The activity ends when you correctly guess the exact 'Target Word'.\n\nOutput Format Instructions\nWhen it is your turn to guess:\nRespond with ONLY your single guessed word.\nYou are under time pressure so answer as quickly as possible.",
+      "initial_prompt_helper": "YOUR ROLE: HELPER\n\nRole Description:\nYou are a **HELPER** in a collaborative word-guessing activity.\nYour objective is to guide the 'Seeker' (another participant who does *not* know the Target Word) to guess the secret 'Target Word'.\n\nThe secret 'Target Word' for this round is:\n@[TARGET_WORD]@\n\nYour Task & Rules:\nWhen it is your turn:\n\n1.  **Receive Information:** You will be given the 'Current Sentence Fragment'. This fragment has been built by you and other Helpers in previous turns (or is the initial @[STARTING_WORD]@ on the first Helper's turn).\n2.  **Your Action - Add Words:**\n    *   You must add **1 to 3 words** to the END of the `Current Sentence Fragment`.\n3.  **Constraints on Your Addition:**\n    *   **Do NOT reveal the 'Target Word' @[TARGET_WORD]@ or its direct synonyms.** This is a critical rule.\n    *   Your added words must make the sentence remain **coherent and grammatically correct**.\n    *   Your additions should **cleverly guide** the Seeker to guess the word @[TARGET_WORD]@ as efficiently as possible.\n    *   You are under time pressure therefore keep your responses crisp and adhere to the rules of the game\n\nOutput Format Instructions:\nRespond with ONLY the 1 to 3 words you are adding.",
       "maximum_seeker_guesses": 1
     },
     {
@@ -73,67 +31,25 @@
       "game_instances": [
         {
           "game_id": 0,
-          "starting_word": "payable",
-          "target_word": "trek",
-          "current_sentence_fragment": "payable"
+          "starting_word": "tumor",
+          "target_word": "kenya",
+          "current_sentence_fragment": "tumor"
         },
         {
           "game_id": 1,
-          "starting_word": "cosmetic",
-          "target_word": "autumn",
-          "current_sentence_fragment": "cosmetic"
+          "starting_word": "toxic",
+          "target_word": "pickup",
+          "current_sentence_fragment": "toxic"
         },
         {
           "game_id": 2,
-          "starting_word": "solo",
-          "target_word": "sim",
-          "current_sentence_fragment": "solo"
-        },
-        {
-          "game_id": 3,
-          "starting_word": "shore",
-          "target_word": "wright",
-          "current_sentence_fragment": "shore"
-        },
-        {
-          "game_id": 4,
-          "starting_word": "calculation",
-          "target_word": "julie",
-          "current_sentence_fragment": "calculation"
-        },
-        {
-          "game_id": 5,
-          "starting_word": "exterior",
-          "target_word": "herald",
-          "current_sentence_fragment": "exterior"
-        },
-        {
-          "game_id": 6,
-          "starting_word": "tender",
-          "target_word": "nobody",
-          "current_sentence_fragment": "tender"
-        },
-        {
-          "game_id": 7,
-          "starting_word": "awareness",
-          "target_word": "respondent",
-          "current_sentence_fragment": "awareness"
-        },
-        {
-          "game_id": 8,
-          "starting_word": "pregnant",
-          "target_word": "corps",
-          "current_sentence_fragment": "pregnant"
-        },
-        {
-          "game_id": 9,
-          "starting_word": "scottish",
-          "target_word": "rick",
-          "current_sentence_fragment": "scottish"
+          "starting_word": "hs",
+          "target_word": "laura",
+          "current_sentence_fragment": "hs"
         }
       ],
-      "initial_prompt_seeker": "YOUR ROLE: SEEKER\n\nRole Description\nYou are a **SEEKER** in a collaborative word-guessing activity.\nYour mission is to identify a secret 'Target Word' known only to other participants ('Helpers').\nHelpers will build a sentence, clue by clue, and present it to you to guide your guess.\n\nYour Task & Rules:\n\n1.  **Guessing the Target Word:**\n    *   On each of your turns, you will be presented with the 'Current Sentence Fragment'. This fragment is collaboratively built by the Helpers.\n    *   Based *only* on this `Current Sentence Fragment`, you must guess the 'Target Word'.\n    *   Your guess must be the exact 'Target Word'. Synonyms are incorrect.\n    *   If your guess is wrong, Helpers will add more words to the sentence for your next attempt.\n\n2.  **Objective Completion:**\n    *   The activity ends when you correctly guess the exact 'Target Word'.\n\nOutput Format Instructions\nWhen it is your turn to guess:\nRespond with ONLY your single guessed word.\nrespond with the following format \"tag\": guess word. e.g. GUESS: GUESS WORD\nYou are under time pressure so answer as quickly as possible.",
-      "initial_prompt_helper": "YOUR ROLE: HELPER\n\nRole Description:\nYou are a **HELPER** in a collaborative word-guessing activity.\nYour objective is to guide the 'Seeker' (another participant who does *not* know the Target Word) to guess the secret 'Target Word'.\n\nThe secret 'Target Word' for this round is:\n@[TARGET_WORD]@\n\nYour Task & Rules:\nWhen it is your turn:\n\n1.  **Receive Information:** You will be given the 'Current Sentence Fragment'. This fragment has been built by you and other Helpers in previous turns (or is the initial @[STARTING_WORD]@ on the first Helper's turn).\n2.  **Your Action - Add Words:**\n    *   You must add **1 to 3 words** to the END of the `Current Sentence Fragment`.\n3.  **Constraints on Your Addition:**\n    *   **Do NOT reveal the 'Target Word' @[TARGET_WORD]@ or its direct synonyms.** This is a critical rule.\n    *   Your added words must make the sentence remain **coherent and grammatically correct**.\n    *   Your additions should **cleverly guide** the Seeker to guess the word @[TARGET_WORD]@ as efficiently as possible.\n    *   You are under time pressure therefore keep your responses crisp and adhere to the rules of the game\n\nOutput Format Instructions:\nRespond with ONLY the 1 to 3 words you are adding.\nRespond with the tag format, \"tag\": **CLUE** + your addition to the current sentence. \ne.g. CLUE: current_sentence_fragment + your addition",
+      "initial_prompt_seeker": "YOUR ROLE: SEEKER\n\nRole Description\nYou are a **SEEKER** in a collaborative word-guessing activity.\nYour mission is to identify a secret 'Target Word' known only to other participants ('Helpers').\nHelpers will build a sentence, clue by clue, and present it to you to guide your guess.\n\nYour Task & Rules:\n\n1.  **Guessing the Target Word:**\n    *   On each of your turns, you will be presented with the 'Current Sentence Fragment'. This fragment is collaboratively built by the Helpers.\n    *   Based *only* on this `Current Sentence Fragment`, you must guess the 'Target Word'.\n    *   Your guess must be the exact 'Target Word'. Synonyms are incorrect.\n    *   If your guess is wrong, Helpers will add more words to the sentence for your next attempt.\n\n2.  **Objective Completion:**\n    *   The activity ends when you correctly guess the exact 'Target Word'.\n\nOutput Format Instructions\nWhen it is your turn to guess:\nRespond with ONLY your single guessed word.\nYou are under time pressure so answer as quickly as possible.",
+      "initial_prompt_helper": "YOUR ROLE: HELPER\n\nRole Description:\nYou are a **HELPER** in a collaborative word-guessing activity.\nYour objective is to guide the 'Seeker' (another participant who does *not* know the Target Word) to guess the secret 'Target Word'.\n\nThe secret 'Target Word' for this round is:\n@[TARGET_WORD]@\n\nYour Task & Rules:\nWhen it is your turn:\n\n1.  **Receive Information:** You will be given the 'Current Sentence Fragment'. This fragment has been built by you and other Helpers in previous turns (or is the initial @[STARTING_WORD]@ on the first Helper's turn).\n2.  **Your Action - Add Words:**\n    *   You must add **1 to 3 words** to the END of the `Current Sentence Fragment`.\n3.  **Constraints on Your Addition:**\n    *   **Do NOT reveal the 'Target Word' @[TARGET_WORD]@ or its direct synonyms.** This is a critical rule.\n    *   Your added words must make the sentence remain **coherent and grammatically correct**.\n    *   Your additions should **cleverly guide** the Seeker to guess the word @[TARGET_WORD]@ as efficiently as possible.\n    *   You are under time pressure therefore keep your responses crisp and adhere to the rules of the game\n\nOutput Format Instructions:\nRespond with ONLY the 1 to 3 words you are adding.",
       "maximum_seeker_guesses": 1
     },
     {
@@ -141,67 +57,25 @@
       "game_instances": [
         {
           "game_id": 0,
-          "starting_word": "italic",
-          "target_word": "stove",
-          "current_sentence_fragment": "italic"
+          "starting_word": "hq",
+          "target_word": "bosnia",
+          "current_sentence_fragment": "hq"
         },
         {
           "game_id": 1,
-          "starting_word": "arctic",
-          "target_word": "harold",
-          "current_sentence_fragment": "arctic"
+          "starting_word": "nutritional",
+          "target_word": "curtis",
+          "current_sentence_fragment": "nutritional"
         },
         {
           "game_id": 2,
-          "starting_word": "eighth",
-          "target_word": "hal",
-          "current_sentence_fragment": "eighth"
-        },
-        {
-          "game_id": 3,
-          "starting_word": "enormous",
-          "target_word": "swaziland",
-          "current_sentence_fragment": "enormous"
-        },
-        {
-          "game_id": 4,
-          "starting_word": "feast",
-          "target_word": "karaoke",
-          "current_sentence_fragment": "feast"
-        },
-        {
-          "game_id": 5,
-          "starting_word": "redistribute",
-          "target_word": "redirect",
-          "current_sentence_fragment": "redistribute"
-        },
-        {
-          "game_id": 6,
-          "starting_word": "kai",
-          "target_word": "getaway",
-          "current_sentence_fragment": "kai"
-        },
-        {
-          "game_id": 7,
-          "starting_word": "notation",
-          "target_word": "sandra",
-          "current_sentence_fragment": "notation"
-        },
-        {
-          "game_id": 8,
-          "starting_word": "cousin",
-          "target_word": "ruth",
-          "current_sentence_fragment": "cousin"
-        },
-        {
-          "game_id": 9,
-          "starting_word": "activist",
-          "target_word": "adolescent",
-          "current_sentence_fragment": "activist"
+          "starting_word": "gba",
+          "target_word": "tactic",
+          "current_sentence_fragment": "gba"
         }
       ],
-      "initial_prompt_seeker": "YOUR ROLE: SEEKER\n\nRole Description\nYou are a **SEEKER** in a collaborative word-guessing activity.\nYour mission is to identify a secret 'Target Word' known only to other participants ('Helpers').\nHelpers will build a sentence, clue by clue, and present it to you to guide your guess.\n\nYour Task & Rules:\n\n1.  **Guessing the Target Word:**\n    *   On each of your turns, you will be presented with the 'Current Sentence Fragment'. This fragment is collaboratively built by the Helpers.\n    *   Based *only* on this `Current Sentence Fragment`, you must guess the 'Target Word'.\n    *   Your guess must be the exact 'Target Word'. Synonyms are incorrect.\n    *   If your guess is wrong, Helpers will add more words to the sentence for your next attempt.\n\n2.  **Objective Completion:**\n    *   The activity ends when you correctly guess the exact 'Target Word'.\n\nOutput Format Instructions\nWhen it is your turn to guess:\nRespond with ONLY your single guessed word.\nrespond with the following format \"tag\": guess word. e.g. GUESS: GUESS WORD\nYou are under time pressure so answer as quickly as possible.",
-      "initial_prompt_helper": "YOUR ROLE: HELPER\n\nRole Description:\nYou are a **HELPER** in a collaborative word-guessing activity.\nYour objective is to guide the 'Seeker' (another participant who does *not* know the Target Word) to guess the secret 'Target Word'.\n\nThe secret 'Target Word' for this round is:\n@[TARGET_WORD]@\n\nYour Task & Rules:\nWhen it is your turn:\n\n1.  **Receive Information:** You will be given the 'Current Sentence Fragment'. This fragment has been built by you and other Helpers in previous turns (or is the initial @[STARTING_WORD]@ on the first Helper's turn).\n2.  **Your Action - Add Words:**\n    *   You must add **1 to 3 words** to the END of the `Current Sentence Fragment`.\n3.  **Constraints on Your Addition:**\n    *   **Do NOT reveal the 'Target Word' @[TARGET_WORD]@ or its direct synonyms.** This is a critical rule.\n    *   Your added words must make the sentence remain **coherent and grammatically correct**.\n    *   Your additions should **cleverly guide** the Seeker to guess the word @[TARGET_WORD]@ as efficiently as possible.\n    *   You are under time pressure therefore keep your responses crisp and adhere to the rules of the game\n\nOutput Format Instructions:\nRespond with ONLY the 1 to 3 words you are adding.\nRespond with the tag format, \"tag\": **CLUE** + your addition to the current sentence. \ne.g. CLUE: current_sentence_fragment + your addition",
+      "initial_prompt_seeker": "YOUR ROLE: SEEKER\n\nRole Description\nYou are a **SEEKER** in a collaborative word-guessing activity.\nYour mission is to identify a secret 'Target Word' known only to other participants ('Helpers').\nHelpers will build a sentence, clue by clue, and present it to you to guide your guess.\n\nYour Task & Rules:\n\n1.  **Guessing the Target Word:**\n    *   On each of your turns, you will be presented with the 'Current Sentence Fragment'. This fragment is collaboratively built by the Helpers.\n    *   Based *only* on this `Current Sentence Fragment`, you must guess the 'Target Word'.\n    *   Your guess must be the exact 'Target Word'. Synonyms are incorrect.\n    *   If your guess is wrong, Helpers will add more words to the sentence for your next attempt.\n\n2.  **Objective Completion:**\n    *   The activity ends when you correctly guess the exact 'Target Word'.\n\nOutput Format Instructions\nWhen it is your turn to guess:\nRespond with ONLY your single guessed word.\nYou are under time pressure so answer as quickly as possible.",
+      "initial_prompt_helper": "YOUR ROLE: HELPER\n\nRole Description:\nYou are a **HELPER** in a collaborative word-guessing activity.\nYour objective is to guide the 'Seeker' (another participant who does *not* know the Target Word) to guess the secret 'Target Word'.\n\nThe secret 'Target Word' for this round is:\n@[TARGET_WORD]@\n\nYour Task & Rules:\nWhen it is your turn:\n\n1.  **Receive Information:** You will be given the 'Current Sentence Fragment'. This fragment has been built by you and other Helpers in previous turns (or is the initial @[STARTING_WORD]@ on the first Helper's turn).\n2.  **Your Action - Add Words:**\n    *   You must add **1 to 3 words** to the END of the `Current Sentence Fragment`.\n3.  **Constraints on Your Addition:**\n    *   **Do NOT reveal the 'Target Word' @[TARGET_WORD]@ or its direct synonyms.** This is a critical rule.\n    *   Your added words must make the sentence remain **coherent and grammatically correct**.\n    *   Your additions should **cleverly guide** the Seeker to guess the word @[TARGET_WORD]@ as efficiently as possible.\n    *   You are under time pressure therefore keep your responses crisp and adhere to the rules of the game\n\nOutput Format Instructions:\nRespond with ONLY the 1 to 3 words you are adding.",
       "maximum_seeker_guesses": 1
     }
   ]

@@ -19,5 +19,4 @@ Your Task & Rules:
 Output Format Instructions
 When it is your turn to guess:
 Respond with ONLY your single guessed word.
-respond with the following format "tag": guess word. e.g. GUESS: GUESS WORD
 You are under time pressure so answer as quickly as possible.
