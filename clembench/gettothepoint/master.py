@@ -6,7 +6,7 @@ import numpy as np
 from clemcore.backends import Model
 from clemcore.clemgame import (GameSpec, GameMaster, GameBenchmark, Player, DialogueGameMaster, GameScorer,
                                GameError, ParseError)
-from clemcore.clemgame.master import ParseError, RuleViolationError
+from clemcore.clemgame.master import RuleViolationError
 
 from clemcore.clemgame.metrics import METRIC_ABORTED, METRIC_SUCCESS, METRIC_LOSE, METRIC_REQUEST_COUNT, \
     METRIC_REQUEST_COUNT_VIOLATED, METRIC_REQUEST_COUNT_PARSED, BENCH_SCORE
