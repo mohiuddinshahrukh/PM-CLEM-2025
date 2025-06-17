@@ -1,0 +1,10 @@
+,game,model,experiment,episode,metric,value
+0,get_to_the_point,gemini-1.5-flash-002-t0.0--gemini-1.5-flash-002-t0.0,0_exp_en,episode_1,Request Count,13.0
+1,get_to_the_point,gemini-1.5-flash-002-t0.0--gemini-1.5-flash-002-t0.0,0_exp_en,episode_1,Parsed Request Count,13.0
+2,get_to_the_point,gemini-1.5-flash-002-t0.0--gemini-1.5-flash-002-t0.0,0_exp_en,episode_1,Violated Request Count,0.0
+3,get_to_the_point,gemini-1.5-flash-002-t0.0--gemini-1.5-flash-002-t0.0,0_exp_en,episode_1,Request Success Ratio,1.0
+4,get_to_the_point,gemini-1.5-flash-002-t0.0--gemini-1.5-flash-002-t0.0,0_exp_en,episode_1,Aborted,0.0
+5,get_to_the_point,gemini-1.5-flash-002-t0.0--gemini-1.5-flash-002-t0.0,0_exp_en,episode_1,Lose,1.0
+6,get_to_the_point,gemini-1.5-flash-002-t0.0--gemini-1.5-flash-002-t0.0,0_exp_en,episode_1,Success,0.0
+7,get_to_the_point,gemini-1.5-flash-002-t0.0--gemini-1.5-flash-002-t0.0,0_exp_en,episode_1,Main Score,0.0
+8,get_to_the_point,gemini-1.5-flash-002-t0.0--gemini-1.5-flash-002-t0.0,0_exp_en,episode_1,Played,1.0
