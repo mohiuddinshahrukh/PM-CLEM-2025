@@ -3,7 +3,7 @@ import time
 
 class GrammarChecker:
     
-    def __init__(self, language='en-US', delay_seconds=2):
+    def __init__(self, language='en-US', delay_seconds=0.25):
         
         self.language = language
         self.delay_seconds = delay_seconds

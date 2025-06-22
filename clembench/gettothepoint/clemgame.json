@@ -4,6 +4,6 @@
   "main_game": "get_to_the_point",
   "players": "two",
   "image": "none",
-  "languages": ["en"],
+  "languages": ["en","de"],
   "benchmark": []
 }

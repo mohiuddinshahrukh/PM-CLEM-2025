@@ -19,5 +19,5 @@ Helper will build a sentence, clue by clue, and present it to you to guide your 
     *   The game ends when you correctly guess the exact 'Target Word'.
 
 ### Output Format Instructions
-Make your guesses by just saying the word using the following form: GUESS: <a word> newline COT:<Chain of Thoughts>
+Make your guesses by just saying the word using the following form: GUESS:<a word> newline COT:<Chain Of Thought>
 You are under time pressure so answer as quickly as possible.
