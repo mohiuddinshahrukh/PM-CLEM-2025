@@ -1,6 +1,7 @@
 myclem/
 clemgame-template/
 
+conceptnet-numberbatch
 
 #results
 
@@ -8,6 +9,7 @@ clemgame-template/
 __pycache__/
 *.py[cod]
 *$py.class
+
 
 key.json
 
@@ -182,3 +184,21 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Large data files
+*.zip
+*.gz
+*.txt
+
+# Exclude embeddings and dumps
+glove.6B/
+glove.6B.100d.txt
+glove.6B.zip
+numberbatch-en-19.08.txt
+numberbatch-en-19.08.txt.gz
+enwiki-latest-all-titles-in-ns0/
+enwiki-latest-all-titles-in-ns0.gz
+
+# OS artifacts
+.DS_Store
+Thumbs.db

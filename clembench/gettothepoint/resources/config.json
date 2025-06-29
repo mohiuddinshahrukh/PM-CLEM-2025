@@ -1,0 +1,12 @@
+{
+  "n_instances": 1,
+  "n_experiments": 1,
+  "maximum_seeker_guesses": 5,
+  "language": "english",
+  "game_name": "get to the point",
+  "levels": [
+    "high"
+  ],
+  "range_of_word_additions": 3,
+  "random_seed_value": 73128361
+}

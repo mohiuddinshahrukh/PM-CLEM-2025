@@ -5,34 +5,50 @@ from clemcore.clemgame import GameInstanceGenerator
 
 logger = logging.getLogger(__name__)
 
-N_INSTANCES = 1
-LANGUAGE = "en"
-# Seed for reproducibility
-random.seed(73128361)
-
 
 class GetToThePointGameInstanceGenerator(GameInstanceGenerator):
     def __init__(self):
         super().__init__(os.path.dirname(__file__))
-        self.language = LANGUAGE
+        self.configurations = self.load_json('./resources/config.json')
+        self.game_name = self.configurations['game_name']
+        self.language = self.configurations['language']
 
     def on_generate(self):
-        start_words = self.load_file('resources/start_words.txt').strip('\n').split('\n')
-        target_words = self.load_file('resources/target_words.txt').strip('\n').split('\n')
-        prompt_seeker = self.load_file('resources/initial_prompts/initial_prompt_seeker.txt')
-        prompt_helper = self.load_file('resources/initial_prompts/initial_prompt_helper.txt')
+        try:
+            word_data = self.load_json('resources/get_to_the_point_words.json')
+            prompt_seeker = self.load_file('resources/initial_prompts/initial_prompt_seeker.txt')
+            prompt_helper = self.load_file('resources/initial_prompts/initial_prompt_helper.txt')
+        except Exception as e:
+            logger.error("Error loading resources in on_generate(): %s", str(e), exc_info=True)
+            return
 
-        for index, level in enumerate(['level_1']):
-            experiment = self.add_experiment(f'exp_{str(level)}_{self.language}')
-
+        for level in self.configurations['levels']:
+            experiment = self.add_experiment(f'exp_level_{level}_{self.language}')
             experiment['initial_prompt_seeker'] = prompt_seeker
             experiment['initial_prompt_helper'] = prompt_helper
+            experiment['maximum_seeker_guesses'] = self.configurations['maximum_seeker_guesses']
 
-            for j in range(len(start_words)):
-                instance = self.add_game_instance(experiment, j)
-                instance['starting_word'] = start_words[j]
-                instance['target_word'] = target_words[j]
-                instance['current_sentence_fragment'] = start_words[j]
+            word_pairs = word_data.get(level, []).copy()
+            if len(word_pairs) < self.configurations['n_instances']:
+                logger.warning(
+                    f"Not enough word pairs for level '{level}': "
+                    f"required {self.configurations['n_instances']}, found {len(word_pairs)}"
+                )
+                continue
+
+            random.shuffle(word_pairs)
+
+            for game_id in range(self.configurations['n_instances']):
+                pair = word_pairs[game_id]
+                start_word = pair["start"]
+                target_word = pair["target"]
+                similarity = pair["similarity"]
+
+                instance = self.add_game_instance(experiment, game_id)
+                instance['start_word'] = start_word
+                instance['target_word'] = target_word
+                instance['similarity'] = similarity
+                instance['current_sentence_fragment'] = start_word
 
 
 if __name__ == '__main__':

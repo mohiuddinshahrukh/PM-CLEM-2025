@@ -6,7 +6,7 @@ import numpy as np
 from clemcore.backends import Model
 from clemcore.clemgame import (GameSpec, GameMaster, GameBenchmark, Player, DialogueGameMaster, GameScorer,
                                GameError, ParseError)
-from clemcore.clemgame.master import ParseError, RuleViolationError
+from clemcore.clemgame.master import RuleViolationError
 
 from clemcore.clemgame.metrics import METRIC_ABORTED, METRIC_SUCCESS, METRIC_LOSE, METRIC_REQUEST_COUNT, \
     METRIC_REQUEST_COUNT_VIOLATED, METRIC_REQUEST_COUNT_PARSED, BENCH_SCORE
@@ -18,88 +18,95 @@ logger = logging.getLogger(__name__)
 
 @dataclass
 class GameState:
+    start_word: str
     target_word: str
-    max_rounds: int
+
+    maximum_seeker_guesses: int
     initial_prompt_seeker: str
     initial_prompt_helper: str
+    range_of_word_additions: int
+    current_sentence_fragment: str
+    last_seeker_guess: str
+
     success: bool = False
     failure: bool = False
     aborted: bool = False
-
-    last_seeker_guess: str = None
-    last_sentence_fragment: str = None
-    last_sentence_fragment_error: str = None
 
 
 class GetToThePoint(DialogueGameMaster):
 
     def __init__(self, game_name: str, game_path: str, experiment: Dict, player_models: List[Model]):
         super().__init__(game_name, game_path, experiment, player_models)
+        self.configurations = self.load_json('./resources/config.json')
 
     def _on_setup(self, **game_instance):
 
         self.game_instance = game_instance
         self.target_word = game_instance['target_word']
+        self.start_word = game_instance['start_word']
         self.initial_prompt_seeker = self.experiment['initial_prompt_seeker']
         self.initial_prompt_helper = self.experiment['initial_prompt_helper']
 
-        self.initial_prompt_helper = self.initial_prompt_helper.replace('@[TARGET_WORD]@', self.target_word)
-        self.current_sentence = game_instance['current_sentence_fragment']
+        self.initial_prompt_helper = self.initial_prompt_helper.replace('[@START_WORD@]', self.start_word).replace(
+            '@[TARGET_WORD]@', self.target_word)
+        self.current_sentence_fragment = game_instance['current_sentence_fragment']
 
-        self.helper_player = Helper(self.player_models[0])
-        self.seeker_player = Seeker(self.player_models[1])
+        self.helper_player = Helper(self.player_models[0], 'Helper')
+        self.seeker_player = Seeker(self.player_models[1], 'Seeker')
+
+        self.maximum_seeker_guesses = self.experiment['maximum_seeker_guesses']
+        self.range_of_word_additions = self.configurations['range_of_word_additions']
 
         self.add_player(self.helper_player, initial_prompt=self.initial_prompt_helper,
-                        initial_context=self.current_sentence)
+                        initial_context=self.current_sentence_fragment)
 
-        self.add_player(self.seeker_player, initial_prompt=self.initial_prompt_seeker,
-                        initial_context=self.current_sentence)
+        self.add_player(self.seeker_player, initial_prompt=self.initial_prompt_seeker)
 
-        self.state = GameState(game_instance["target_word"], initial_prompt_seeker=self.initial_prompt_seeker,
+        self.state = GameState(start_word=self.start_word, target_word=self.target_word,
+                               initial_prompt_seeker=self.initial_prompt_seeker,
                                initial_prompt_helper=self.initial_prompt_helper,
-                               max_rounds=3)
-
-    def _does_game_proceed(self):
-        return not (self.state.aborted or self.state.failure or self.state.success)
+                               maximum_seeker_guesses=self.maximum_seeker_guesses,
+                               range_of_word_additions=self.range_of_word_additions,
+                               current_sentence_fragment=self.current_sentence_fragment, last_seeker_guess='')
 
     def _parse_response(self, player: Player, response: str) -> str:
         # Here we need to implement the grammar stuff and all and see if the response is correct or not
-        if response:
-            cleaned_response = response.strip().lower()
-            print(f"\n\n\n[ParsedResponse] Player '{player.name}' responded: {cleaned_response}")
-            return cleaned_response
-        else:
-            print(f"[ParsedResponse] Player '{player.name}' gave no response.")
-            raise ParseError
+        if player == self.helper_player:
+            # if self.start_word not in response:
+            #     self.log_to_self("invalid format: START word not used in sentence fragment", "abort game")
+            #     raise ParseError("The sentence provided by the helper doesn't contain the starting word")
+            if self.target_word in response:
+                self.log_to_self("invalid format: TARGET word revealed in sentence fragment", "abort game")
+                raise ParseError("Target word revealed to seeker")
+
+        if player == self.seeker_player:
+            if len(response.split(" ")) > 1:
+                self.log_to_self("invalid format: Seeker guess contains more than one word", "abort game")
+                raise ParseError("Seeker response contains more than 1 word")
+
+        return response
 
     def _advance_game(self, player: Player, parsed_response: str):
 
         if player == self.helper_player:
-            if len(parsed_response.split(" ")) > 3:
-                raise RuleViolationError("guess has more than three words", parsed_response)
-            self.log_to_self("valid sentence_fragment", parsed_response)
-            self.current_sentence += f' {parsed_response}'
-            # PARSED CURRENT SENTENCE
-            print(f'\nPARSED CURRENT SENTENCE HELPER: {self.current_sentence}')
-            self.set_context_for(self.seeker_player, self.current_sentence)
+            self.current_sentence_fragment += f' {parsed_response}'
+            self.set_context_for(self.seeker_player, self.current_sentence_fragment)
 
         if player == self.seeker_player:
-            if len(parsed_response.split(" ")) > 1:
-                raise RuleViolationError("guess has more than one word", parsed_response)
-            self.log_to_self("valid guess", parsed_response)
 
-            print('self.seeker_player_RESPONSE:::::::', parsed_response)
             self.state.last_seeker_guess = parsed_response
-
             if self.state.last_seeker_guess.lower() == self.state.target_word:
                 self.log_to_self("correct guess", "end game")
                 self.state.success = True
+            else:
+                self.current_sentence_fragment += f' {parsed_response}'
+                self.set_context_for(self.helper_player, self.current_sentence_fragment)
 
-            self.current_sentence += f' {parsed_response}'
-            self.set_context_for(self.helper_player, self.current_sentence)
+        if self.current_round == self.state.maximum_seeker_guesses - 1:  # zero-based
+            raise RuleViolationError(f"max rounds ({self.state.maximum_seeker_guesses}) reached")
 
-        if self.current_round == self.state.max_rounds - 1:  # zero-based
-            raise RuleViolationError(f"max rounds ({self.state.max_rounds}) reached")
+    def _does_game_proceed(self):
+        return not (self.state.aborted or self.state.failure or self.state.success)
 
     def _on_game_error(self, error: GameError):
         # note: we could also introduce more concrete subclasses e.g. InvalidClueError and handle them here individually
