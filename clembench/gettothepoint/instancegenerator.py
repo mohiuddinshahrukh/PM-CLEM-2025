@@ -12,6 +12,9 @@ class GetToThePointGameInstanceGenerator(GameInstanceGenerator):
         self.configurations = self.load_json('./resources/config.json')
         self.game_name = self.configurations['game_name']
         self.language = self.configurations['language']
+        self.configurations = self.load_json('./resources/config.json')
+        self.game_name = self.configurations['game_name']
+        self.language = self.configurations['language']
 
     def on_generate(self):
         try:
