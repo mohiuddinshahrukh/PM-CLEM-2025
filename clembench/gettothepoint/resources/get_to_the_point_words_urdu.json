@@ -1,0 +1,362 @@
+{
+    "low": [
+        {
+            "start": "کہا",
+            "target": "کل",
+            "similarity": 0.4,
+            "level": "low"
+        },
+        {
+            "start": "ایک",
+            "target": "پائیدار",
+            "similarity": 0.4,
+            "level": "low"
+        },
+        {
+            "start": "نیا",
+            "target": "انفراسٹرکچر",
+            "similarity": 0.3999,
+            "level": "low"
+        },
+        {
+            "start": "بھی",
+            "target": "مورس",
+            "similarity": 0.4,
+            "level": "low"
+        },
+        {
+            "start": "دو",
+            "target": "مائیکل",
+            "similarity": 0.4,
+            "level": "low"
+        },
+        {
+            "start": "پہلا",
+            "target": "مین ہیٹن",
+            "similarity": 0.3999,
+            "level": "low"
+        },
+        {
+            "start": "سال",
+            "target": "طنزیہ",
+            "similarity": 0.3997,
+            "level": "low"
+        },
+        {
+            "start": "لوگ",
+            "target": "نشان",
+            "similarity": 0.3998,
+            "level": "low"
+        },
+        {
+            "start": "فیصد",
+            "target": "علاوہ",
+            "similarity": 0.3995,
+            "level": "low"
+        },
+        {
+            "start": "آخری",
+            "target": "قابوپانا",
+            "similarity": 0.3999,
+            "level": "low"
+        },
+        {
+            "start": "حکومت",
+            "target": "فلسطین",
+            "similarity": 0.3999,
+            "level": "low"
+        },
+        {
+            "start": "وقت",
+            "target": "متن",
+            "similarity": 0.3999,
+            "level": "low"
+        },
+        {
+            "start": "سالوں",
+            "target": "برطرف",
+            "similarity": 0.4,
+            "level": "low"
+        },
+        {
+            "start": "دنیا",
+            "target": "متحرک",
+            "similarity": 0.3998,
+            "level": "low"
+        },
+        {
+            "start": "تین",
+            "target": "پیرس",
+            "similarity": 0.4,
+            "level": "low"
+        },
+        {
+            "start": "صدر",
+            "target": "ذہانت",
+            "similarity": 0.3999,
+            "level": "low"
+        },
+        {
+            "start": "متحد",
+            "target": "عام",
+            "similarity": 0.3999,
+            "level": "low"
+        },
+        {
+            "start": "مئی",
+            "target": "فلم",
+            "similarity": 0.3999,
+            "level": "low"
+        }
+    ],
+    "medium": [
+        {
+            "start": "ویٹو",
+            "target": "پابندی",
+            "similarity": 0.546,
+            "level": "medium"
+        },
+        {
+            "start": "بغاوت",
+            "target": "مظاہرہ",
+            "similarity": 0.5495,
+            "level": "medium"
+        },
+        {
+            "start": "قدیم ترین",
+            "target": "مجموعہ",
+            "similarity": 0.5496,
+            "level": "medium"
+        },
+        {
+            "start": "غیریقینی",
+            "target": "قرض",
+            "similarity": 0.5497,
+            "level": "medium"
+        },
+        {
+            "start": "مضافاتی",
+            "target": "کنارہ آب",
+            "similarity": 0.5287,
+            "level": "medium"
+        },
+        {
+            "start": "چچا",
+            "target": "بچہ",
+            "similarity": 0.5494,
+            "level": "medium"
+        },
+        {
+            "start": "اکیلا",
+            "target": "جائز",
+            "similarity": 0.5489,
+            "level": "medium"
+        },
+        {
+            "start": "بل بورڈ",
+            "target": "بیسٹ سیلر",
+            "similarity": 0.5454,
+            "level": "medium"
+        },
+        {
+            "start": "ہتھیار ڈالنا",
+            "target": "مطالبہ کرنا",
+            "similarity": 0.5431,
+            "level": "medium"
+        },
+        {
+            "start": "پیک",
+            "target": "مشروب",
+            "similarity": 0.5416,
+            "level": "medium"
+        },
+        {
+            "start": "بالکل صحیح",
+            "target": "نشان لگانا",
+            "similarity": 0.5493,
+            "level": "medium"
+        },
+        {
+            "start": "مارک",
+            "target": "جمی",
+            "similarity": 0.5479,
+            "level": "medium"
+        },
+        {
+            "start": "کریم",
+            "target": "جیلی",
+            "similarity": 0.5494,
+            "level": "medium"
+        },
+        {
+            "start": "ایوانز",
+            "target": "پارسنز",
+            "similarity": 0.5495,
+            "level": "medium"
+        },
+        {
+            "start": "ریت",
+            "target": "پتھریلا",
+            "similarity": 0.547,
+            "level": "medium"
+        },
+        {
+            "start": "نجی طور پر",
+            "target": "باخبر",
+            "similarity": 0.5486,
+            "level": "medium"
+        },
+        {
+            "start": "بارودی",
+            "target": "تابکار",
+            "similarity": 0.5464,
+            "level": "medium"
+        },
+        {
+            "start": "میک اپ",
+            "target": "بال",
+            "similarity": 0.532,
+            "level": "medium"
+        },
+        {
+            "start": "مشہور شخصیت",
+            "target": "مووی",
+            "similarity": 0.5479,
+            "level": "medium"
+        },
+        {
+            "start": "شامل کیا گیا",
+            "target": "بدلا",
+            "similarity": 0.5486,
+            "level": "medium"
+        },
+        {
+            "start": "افراتفری",
+            "target": "سکون",
+            "similarity": 0.549,
+            "level": "medium"
+        },
+        {
+            "start": "محاصرہ",
+            "target": "بغاوت",
+            "similarity": 0.5489,
+            "level": "medium"
+        },
+        {
+            "start": "کنواری",
+            "target": "مریم",
+            "similarity": 0.5344,
+            "level": "medium"
+        }
+    ],
+    "high": [
+        {
+            "start": "سیلاب",
+            "target": "سونامی",
+            "similarity": 0.6348,
+            "level": "high"
+        },
+        {
+            "start": "اچانک",
+            "target": "طاقت",
+            "similarity": 0.6452,
+            "level": "high"
+        },
+        {
+            "start": "لطف اندوز",
+            "target": "کثرت",
+            "similarity": 0.644,
+            "level": "high"
+        },
+        {
+            "start": "تصویر کشی",
+            "target": "رنگ",
+            "similarity": 0.6447,
+            "level": "high"
+        },
+        {
+            "start": "میٹھا",
+            "target": "مرچ مصالحہ دار",
+            "similarity": 0.6483,
+            "level": "high"
+        },
+        {
+            "start": "ریلوے",
+            "target": "ٹرام وے",
+            "similarity": 0.6291,
+            "level": "high"
+        },
+        {
+            "start": "اختتام",
+            "target": "دوڑ",
+            "similarity": 0.6496,
+            "level": "high"
+        },
+        {
+            "start": "لازمی",
+            "target": "اہم",
+            "similarity": 0.6454,
+            "level": "high"
+        },
+        {
+            "start": "شرکت کرنا",
+            "target": "کانفرنس",
+            "similarity": 0.6404,
+            "level": "high"
+        },
+        {
+            "start": "ہیرس",
+            "target": "گلین",
+            "similarity": 0.6479,
+            "level": "high"
+        },
+        {
+            "start": "صحرا",
+            "target": "خشک",
+            "similarity": 0.6346,
+            "level": "high"
+        },
+        {
+            "start": "روانگی",
+            "target": "پیروی",
+            "similarity": 0.6365,
+            "level": "high"
+        },
+        {
+            "start": "تھامسن",
+            "target": "براؤن",
+            "similarity": 0.6485,
+            "level": "high"
+        },
+        {
+            "start": "خاموش",
+            "target": "خوش",
+            "similarity": 0.6439,
+            "level": "high"
+        },
+        {
+            "start": "جیسن",
+            "target": "کیلی",
+            "similarity": 0.6479,
+            "level": "high"
+        },
+        {
+            "start": "موٹا",
+            "target": "دودھ",
+            "similarity": 0.6386,
+            "level": "high"
+        },
+        {
+            "start": "پیٹا ہوا",
+            "target": "دو بار",
+            "similarity": 0.6392,
+            "level": "high"
+        },
+        {
+            "start": "کیپ",
+            "target": "جزیرہ",
+            "similarity": 0.6329,
+            "level": "high"
+        }
+    ]
+}

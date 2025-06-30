@@ -18,9 +18,9 @@ class GetToThePointGameInstanceGenerator(GameInstanceGenerator):
 
     def on_generate(self):
         try:
-            word_data = self.load_json('resources/get_to_the_point_words.json')
-            prompt_seeker = self.load_file('resources/initial_prompts/initial_prompt_seeker.txt')
-            prompt_helper = self.load_file('resources/initial_prompts/initial_prompt_helper.txt')
+            word_data = self.load_json('resources/get_to_the_point_words_urdu.json')
+            prompt_seeker = self.load_file('resources/initial_prompts/initial_prompt_seeker_urdu.txt')
+            prompt_helper = self.load_file('resources/initial_prompts/initial_prompt_helper_urdu.txt')
         except Exception as e:
             logger.error("Error loading resources in on_generate(): %s", str(e), exc_info=True)
             return

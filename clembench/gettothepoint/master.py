@@ -51,9 +51,12 @@ class GetToThePoint(DialogueGameMaster):
         self.range_of_word_additions = self.configurations['range_of_word_additions']
 
         self.initial_prompt_helper = self.initial_prompt_helper.replace('$START_WORD$', self.start_word).replace(
-            '$TARGET_WORD$', self.target_word).replace('$N$', str(self.maximum_seeker_guesses))
+            '$TARGET_WORD$', self.target_word).replace('$N$', str(self.maximum_seeker_guesses)).replace(
+            '$HELPER_PROMPT_WORD$', self.configurations['HELPER_PROMPT_WORD'])
 
-        self.initial_prompt_seeker = self.initial_prompt_seeker.replace('$N$', str(self.maximum_seeker_guesses))
+        self.initial_prompt_seeker = self.initial_prompt_seeker.replace('$N$',
+                                                                        str(self.maximum_seeker_guesses)).replace(
+            '$SEEKER_PROMPT_WORD$', self.configurations['SEEKER_PROMPT_WORD'])
 
         self.current_sentence_fragment = game_instance['current_sentence_fragment']
         self.helper_player = Helper(self.player_models[0], 'Helper')

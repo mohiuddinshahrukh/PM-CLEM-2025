@@ -1,1 +1,91 @@
-{"experiments": [{"name": "exp_level_high_english", "game_instances": [{"game_id": 0, "start_word": "post", "target_word": "last", "similarity": 0.6481, "current_sentence_fragment": "post"}, {"game_id": 1, "start_word": "negligent", "target_word": "liable", "similarity": 0.6354, "current_sentence_fragment": "negligent"}, {"game_id": 2, "start_word": "featherweight", "target_word": "boxer", "similarity": 0.6108, "current_sentence_fragment": "featherweight"}], "initial_prompt_seeker": "You are playing a collaborative word guessing game in which you have to guess a target word that another player describes to you.\n\nRules:\n(a) You can make one guess at each trial.\n(b) You win when you guess the target word.\n(c) You lose when you cannot guess it in $N$ tries.\n\nEnd conditions:\n(i) You guess the start word\n(ii) You run out of tries\n\n\nAfter each trial you will get a new hint from the other player which starts with CLUE.\n\noutput format:\nMake your guesses by just saying the word using the following form: GUESS: <a word>\n\n\nLet us start.\nADHERE TO THE RULES!!!", "initial_prompt_helper": "You are playing a collaborative word guessing game in which you have to make a clever sentence that leads to a target word for another player to guess.\n\nRules:\n(a) You have to reply in the form: CLUE: <start word + 3 words>. Guesses from the other player will start with GUESS.\n(b) You cannot use the target word itself in your clever sentence.\n\nEnd conditions:\n(i) If you use the target word in your description, then you lose.\n(ii) If the other player can guess the target word in $N$ tries, you both win.\n\nLet us start.\n\nThis is the target word that you need to cleverly make the other guess:\n$TARGET_WORD$\n\nThis is the start word that you need to add your words to:\n$START_WORD$\n\nImportant: You are under time pressure, give short descriptions that are to the point!\nADHERE TO THE RULES!!!\n", "maximum_seeker_guesses": 7}]}
+{
+  "experiments": [
+    {
+      "name": "exp_level_high_urdu",
+      "game_instances": [
+        {
+          "game_id": 0,
+          "start_word": "جیسن",
+          "target_word": "کیلی",
+          "similarity": 0.6479,
+          "current_sentence_fragment": "جیسن"
+        },
+        {
+          "game_id": 1,
+          "start_word": "لازمی",
+          "target_word": "اہم",
+          "similarity": 0.6454,
+          "current_sentence_fragment": "لازمی"
+        },
+        {
+          "game_id": 2,
+          "start_word": "تھامسن",
+          "target_word": "براؤن",
+          "similarity": 0.6485,
+          "current_sentence_fragment": "تھامسن"
+        }
+      ],
+      "initial_prompt_seeker": "آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک خفیہ لفظ کا اندازہ لگانا ہے جو دوسرا کھلاڑی آپ کو بیان کرے گا۔\n\n### قواعد:\n(الف) آپ ہر کوشش میں صرف ایک اندازہ لگا سکتے ہیں۔  \n(ب) جب آپ درست ہدفی لفظ کا اندازہ لگا لیتے ہیں، تو آپ جیت جاتے ہیں۔  \n(ج) اگر آپ $N$ کوششوں میں درست لفظ نہ بتا سکیں، تو آپ ہار جاتے ہیں۔\n\n---\n\n### اختتامی حالات:\n(اول) اگر آپ آغاز والا لفظ (start word) ہی اندازہ لگا لیں۔  \n(دوم) اگر آپ کی تمام کوششیں ختم ہو جائیں۔\n\n---\n\nہر کوشش کے بعد آپ کو دوسرے کھلاڑی کی طرف سے ایک نیا اشارہ ملے گا جو **CLUE** سے شروع ہوگا۔\n\n---\n\n### آؤٹ پٹ فارمیٹ:\nاپنے اندازے صرف ایک لفظ میں اس شکل میں دیں:  \n**$SEEKER_PROMPT_WORD$:** <کوئی ایک لفظ>\n\n---\n\nچلیں شروع کرتے ہیں۔  \n**قواعد کی مکمل پابندی کریں!!!**\n",
+      "initial_prompt_helper": "آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک ہوشیار جملہ بنانا ہے جو دوسرے کھلاڑی کو ہدفی لفظ تک پہنچائے۔\n\n### قواعد:\n(الف) آپ کو اس شکل میں جواب دینا ہوگا:  \n**$HELPER_PROMPT_WORD$:** <آغاز والا لفظ + 3 اضافی الفاظ>  \nدوسرے کھلاڑی کی طرف سے اندازے **GUESS** سے شروع ہوں گے۔  \n(ب) آپ اپنے جملے میں ہدفی لفظ کا براہ راست استعمال نہیں کر سکتے۔\n\n---\n\n### اختتامی حالات:\n(اول) اگر آپ اپنے بیان میں ہدفی لفظ استعمال کرلیں تو آپ ہار جائیں گے۔  \n(دوم) اگر دوسرا کھلاڑی $N$ کوششوں میں ہدفی لفظ درست اندازہ کر لے تو آپ دونوں جیت جائیں گے۔\n\n---\n\nچلیں شروع کریں۔\n\n---\n\nیہ وہ ہدفی لفظ ہے جس کا اندازہ آپ کو دوسرے کھلاڑی سے کروانا ہے:  \n**$TARGET_WORD$**\n\n---\n\nیہ آغاز والا لفظ ہے جس میں آپ نے تین الفاظ کا اضافہ کرنا ہے:  \n**$START_WORD$**\n\n---\n\n**اہم:** آپ وقت کے دباؤ میں ہیں، مختصر اور جامع جملے بنائیں!  \n**قواعد کی مکمل پابندی کریں!!!**\n",
+      "maximum_seeker_guesses": 7
+    },
+    {
+      "name": "exp_level_medium_urdu",
+      "game_instances": [
+        {
+          "game_id": 0,
+          "start_word": "ویٹو",
+          "target_word": "پابندی",
+          "similarity": 0.546,
+          "current_sentence_fragment": "ویٹو"
+        },
+        {
+          "game_id": 1,
+          "start_word": "کریم",
+          "target_word": "جیلی",
+          "similarity": 0.5494,
+          "current_sentence_fragment": "کریم"
+        },
+        {
+          "game_id": 2,
+          "start_word": "بارودی",
+          "target_word": "تابکار",
+          "similarity": 0.5464,
+          "current_sentence_fragment": "بارودی"
+        }
+      ],
+      "initial_prompt_seeker": "آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک خفیہ لفظ کا اندازہ لگانا ہے جو دوسرا کھلاڑی آپ کو بیان کرے گا۔\n\n### قواعد:\n(الف) آپ ہر کوشش میں صرف ایک اندازہ لگا سکتے ہیں۔  \n(ب) جب آپ درست ہدفی لفظ کا اندازہ لگا لیتے ہیں، تو آپ جیت جاتے ہیں۔  \n(ج) اگر آپ $N$ کوششوں میں درست لفظ نہ بتا سکیں، تو آپ ہار جاتے ہیں۔\n\n---\n\n### اختتامی حالات:\n(اول) اگر آپ آغاز والا لفظ (start word) ہی اندازہ لگا لیں۔  \n(دوم) اگر آپ کی تمام کوششیں ختم ہو جائیں۔\n\n---\n\nہر کوشش کے بعد آپ کو دوسرے کھلاڑی کی طرف سے ایک نیا اشارہ ملے گا جو **CLUE** سے شروع ہوگا۔\n\n---\n\n### آؤٹ پٹ فارمیٹ:\nاپنے اندازے صرف ایک لفظ میں اس شکل میں دیں:  \n**$SEEKER_PROMPT_WORD$:** <کوئی ایک لفظ>\n\n---\n\nچلیں شروع کرتے ہیں۔  \n**قواعد کی مکمل پابندی کریں!!!**\n",
+      "initial_prompt_helper": "آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک ہوشیار جملہ بنانا ہے جو دوسرے کھلاڑی کو ہدفی لفظ تک پہنچائے۔\n\n### قواعد:\n(الف) آپ کو اس شکل میں جواب دینا ہوگا:  \n**$HELPER_PROMPT_WORD$:** <آغاز والا لفظ + 3 اضافی الفاظ>  \nدوسرے کھلاڑی کی طرف سے اندازے **GUESS** سے شروع ہوں گے۔  \n(ب) آپ اپنے جملے میں ہدفی لفظ کا براہ راست استعمال نہیں کر سکتے۔\n\n---\n\n### اختتامی حالات:\n(اول) اگر آپ اپنے بیان میں ہدفی لفظ استعمال کرلیں تو آپ ہار جائیں گے۔  \n(دوم) اگر دوسرا کھلاڑی $N$ کوششوں میں ہدفی لفظ درست اندازہ کر لے تو آپ دونوں جیت جائیں گے۔\n\n---\n\nچلیں شروع کریں۔\n\n---\n\nیہ وہ ہدفی لفظ ہے جس کا اندازہ آپ کو دوسرے کھلاڑی سے کروانا ہے:  \n**$TARGET_WORD$**\n\n---\n\nیہ آغاز والا لفظ ہے جس میں آپ نے تین الفاظ کا اضافہ کرنا ہے:  \n**$START_WORD$**\n\n---\n\n**اہم:** آپ وقت کے دباؤ میں ہیں، مختصر اور جامع جملے بنائیں!  \n**قواعد کی مکمل پابندی کریں!!!**\n",
+      "maximum_seeker_guesses": 7
+    },
+    {
+      "name": "exp_level_low_urdu",
+      "game_instances": [
+        {
+          "game_id": 0,
+          "start_word": "مئی",
+          "target_word": "فلم",
+          "similarity": 0.3999,
+          "current_sentence_fragment": "مئی"
+        },
+        {
+          "game_id": 1,
+          "start_word": "بھی",
+          "target_word": "مورس",
+          "similarity": 0.4,
+          "current_sentence_fragment": "بھی"
+        },
+        {
+          "game_id": 2,
+          "start_word": "فیصد",
+          "target_word": "علاوہ",
+          "similarity": 0.3995,
+          "current_sentence_fragment": "فیصد"
+        }
+      ],
+      "initial_prompt_seeker": "آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک خفیہ لفظ کا اندازہ لگانا ہے جو دوسرا کھلاڑی آپ کو بیان کرے گا۔\n\n### قواعد:\n(الف) آپ ہر کوشش میں صرف ایک اندازہ لگا سکتے ہیں۔  \n(ب) جب آپ درست ہدفی لفظ کا اندازہ لگا لیتے ہیں، تو آپ جیت جاتے ہیں۔  \n(ج) اگر آپ $N$ کوششوں میں درست لفظ نہ بتا سکیں، تو آپ ہار جاتے ہیں۔\n\n---\n\n### اختتامی حالات:\n(اول) اگر آپ آغاز والا لفظ (start word) ہی اندازہ لگا لیں۔  \n(دوم) اگر آپ کی تمام کوششیں ختم ہو جائیں۔\n\n---\n\nہر کوشش کے بعد آپ کو دوسرے کھلاڑی کی طرف سے ایک نیا اشارہ ملے گا جو **CLUE** سے شروع ہوگا۔\n\n---\n\n### آؤٹ پٹ فارمیٹ:\nاپنے اندازے صرف ایک لفظ میں اس شکل میں دیں:  \n**$SEEKER_PROMPT_WORD$:** <کوئی ایک لفظ>\n\n---\n\nچلیں شروع کرتے ہیں۔  \n**قواعد کی مکمل پابندی کریں!!!**\n",
+      "initial_prompt_helper": "آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک ہوشیار جملہ بنانا ہے جو دوسرے کھلاڑی کو ہدفی لفظ تک پہنچائے۔\n\n### قواعد:\n(الف) آپ کو اس شکل میں جواب دینا ہوگا:  \n**$HELPER_PROMPT_WORD$:** <آغاز والا لفظ + 3 اضافی الفاظ>  \nدوسرے کھلاڑی کی طرف سے اندازے **GUESS** سے شروع ہوں گے۔  \n(ب) آپ اپنے جملے میں ہدفی لفظ کا براہ راست استعمال نہیں کر سکتے۔\n\n---\n\n### اختتامی حالات:\n(اول) اگر آپ اپنے بیان میں ہدفی لفظ استعمال کرلیں تو آپ ہار جائیں گے۔  \n(دوم) اگر دوسرا کھلاڑی $N$ کوششوں میں ہدفی لفظ درست اندازہ کر لے تو آپ دونوں جیت جائیں گے۔\n\n---\n\nچلیں شروع کریں۔\n\n---\n\nیہ وہ ہدفی لفظ ہے جس کا اندازہ آپ کو دوسرے کھلاڑی سے کروانا ہے:  \n**$TARGET_WORD$**\n\n---\n\nیہ آغاز والا لفظ ہے جس میں آپ نے تین الفاظ کا اضافہ کرنا ہے:  \n**$START_WORD$**\n\n---\n\n**اہم:** آپ وقت کے دباؤ میں ہیں، مختصر اور جامع جملے بنائیں!  \n**قواعد کی مکمل پابندی کریں!!!**\n",
+      "maximum_seeker_guesses": 7
+    }
+  ]
+}

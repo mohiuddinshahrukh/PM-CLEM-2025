@@ -13,7 +13,7 @@ End conditions:
 After each trial you will get a new hint from the other player which starts with CLUE.
 
 output format:
-Make your guesses by just saying the word using the following form: GUESS: <a word>
+Make your guesses by just saying the word using the following form: $SEEKER_PROMPT_WORD$: <a word>
 
 
 Let us start.
