@@ -72,7 +72,10 @@ class GetToThePoint(DialogueGameMaster):
                                current_sentence_fragment=self.current_sentence_fragment, last_seeker_guess='')
 
     def _parse_response(self, player: Player, response: str) -> str:
+        response = response.lower()
         # Here we need to implement the grammar stuff and all and see if the response is correct or not
+        # if 'clue:' or 'guess:' in response:
+        #     response = response.replace('clue:', '').replace('guess:', '')
         if player == self.helper_player:
             # if self.start_word not in response:
             #     self.log_to_self("invalid format: START word not used in sentence fragment", "abort game")

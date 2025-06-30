@@ -3,6 +3,7 @@ You are playing a collaborative word guessing game in which you have to make a c
 Rules:
 (a) You have to reply in the form: CLUE: <start word + 3 words>. Guesses from the other player will start with GUESS.
 (b) You cannot use the target word itself in your clever sentence.
+
 End conditions:
 (i) If you use the target word in your description, then you lose.
 (ii) If the other player can guess the target word in $N$ tries, you both win.
@@ -16,3 +17,4 @@ This is the start word that you need to add your words to:
 $START_WORD$
 
 Important: You are under time pressure, give short descriptions that are to the point!
+ADHERE TO THE RULES!!!
