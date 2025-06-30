@@ -53,8 +53,9 @@ class GetToThePoint(DialogueGameMaster):
         self.initial_prompt_helper = self.initial_prompt_helper.replace('$START_WORD$', self.start_word).replace(
             '$TARGET_WORD$', self.target_word).replace('$N$', str(self.maximum_seeker_guesses))
 
-        self.current_sentence_fragment = game_instance['current_sentence_fragment']
+        self.initial_prompt_seeker = self.initial_prompt_seeker.replace('$N$', str(self.maximum_seeker_guesses))
 
+        self.current_sentence_fragment = game_instance['current_sentence_fragment']
         self.helper_player = Helper(self.player_models[0], 'Helper')
         self.seeker_player = Seeker(self.player_models[1], 'Seeker')
 
@@ -91,10 +92,8 @@ class GetToThePoint(DialogueGameMaster):
     def _advance_game(self, player: Player, parsed_response: str):
 
         if player == self.helper_player:
-            self.current_sentence_fragment += f' {parsed_response}'
+            self.current_sentence_fragment = f' {parsed_response}'
             self.set_context_for(self.seeker_player, self.current_sentence_fragment)
-            self.initial_prompt_seeker = self.initial_prompt_seeker.replace('<CLUE_SENTENCE>',
-                                                                            self.current_sentence_fragment)
 
         if player == self.seeker_player:
 
