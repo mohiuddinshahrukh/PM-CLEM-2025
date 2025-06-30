@@ -47,15 +47,16 @@ class GetToThePoint(DialogueGameMaster):
         self.initial_prompt_seeker = self.experiment['initial_prompt_seeker']
         self.initial_prompt_helper = self.experiment['initial_prompt_helper']
 
-        self.initial_prompt_helper = self.initial_prompt_helper.replace('[@START_WORD@]', self.start_word).replace(
-            '@[TARGET_WORD]@', self.target_word)
+        self.maximum_seeker_guesses = self.experiment['maximum_seeker_guesses']
+        self.range_of_word_additions = self.configurations['range_of_word_additions']
+
+        self.initial_prompt_helper = self.initial_prompt_helper.replace('$START_WORD$', self.start_word).replace(
+            '$TARGET_WORD$', self.target_word).replace('$N$', str(self.maximum_seeker_guesses))
+
         self.current_sentence_fragment = game_instance['current_sentence_fragment']
 
         self.helper_player = Helper(self.player_models[0], 'Helper')
         self.seeker_player = Seeker(self.player_models[1], 'Seeker')
-
-        self.maximum_seeker_guesses = self.experiment['maximum_seeker_guesses']
-        self.range_of_word_additions = self.configurations['range_of_word_additions']
 
         self.add_player(self.helper_player, initial_prompt=self.initial_prompt_helper,
                         initial_context=self.current_sentence_fragment)
@@ -80,9 +81,10 @@ class GetToThePoint(DialogueGameMaster):
                 raise ParseError("Target word revealed to seeker")
 
         if player == self.seeker_player:
-            if len(response.split(" ")) > 1:
-                self.log_to_self("invalid format: Seeker guess contains more than one word", "abort game")
-                raise ParseError("Seeker response contains more than 1 word")
+            # if len(response.split(" ")) > 1:
+            #     self.log_to_self("invalid format: Seeker guess contains more than one word", "abort game")
+            #     raise ParseError("Seeker response contains more than 1 word")
+            pass
 
         return response
 
@@ -91,16 +93,18 @@ class GetToThePoint(DialogueGameMaster):
         if player == self.helper_player:
             self.current_sentence_fragment += f' {parsed_response}'
             self.set_context_for(self.seeker_player, self.current_sentence_fragment)
+            self.initial_prompt_seeker = self.initial_prompt_seeker.replace('<CLUE_SENTENCE>',
+                                                                            self.current_sentence_fragment)
 
         if player == self.seeker_player:
 
             self.state.last_seeker_guess = parsed_response
-            if self.state.last_seeker_guess.lower() == self.state.target_word:
+            if self.state.target_word.lower() in self.state.last_seeker_guess.lower():
                 self.log_to_self("correct guess", "end game")
                 self.state.success = True
             else:
-                self.current_sentence_fragment += f' {parsed_response}'
-                self.set_context_for(self.helper_player, self.current_sentence_fragment)
+                self.state.last_seeker_guess = parsed_response
+                self.set_context_for(self.helper_player, self.state.last_seeker_guess)
 
         if self.current_round == self.state.maximum_seeker_guesses - 1:  # zero-based
             raise RuleViolationError(f"max rounds ({self.state.maximum_seeker_guesses}) reached")

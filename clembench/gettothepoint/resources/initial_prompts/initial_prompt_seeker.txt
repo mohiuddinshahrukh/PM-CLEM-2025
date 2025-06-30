@@ -1,20 +1,9 @@
-Scenario:
-You are playing a collaborative game.
-Helpers give you a sentence.
-You as the seeker, given this sentence, make a guess.
-This guess should carefully study the sentence and cleverly try to guess the word that could be being led to.
+You are playing a collaborative word guessing game in which you have to guess a target word that another player describes to you.
 
-Your objective:
-Given the sentence, make a one word guess.
-You as the seeker should not make the same guess twice even if the sentence you get given is the same.
+You can make one guess at each trial. You win when you guess the target word. You lose when you cannot guess it in $N$ tries.
 
-Example:
-Starting word: Police
-Target word: Criminals
+After each trial you will get a new hint from the other player which starts with CLUE.
 
-So if the sentence is: Police loves catching
-Your input is the word:  CRIMINALS
+Make your guesses by just saying the word using the following form: GUESS: <a word>
 
-*IMPORTANT:
-Really focus on the sentence, and then make your guess.
-Reply with ONLY 1 WORD.
+Let us start.

@@ -1,23 +1,18 @@
-Scenario: {You are playing a collaborative game where you are the helper. The helper helps make a sentence that helps the seeker guess a word.}
+You are playing a collaborative word guessing game in which you have to make a clever sentence that leads to a target word for another player to guess.
 
-Objective:{
-Add 3 words to the given word.
-The words added should form a sentence.
-You can only add words and not make a new sentence.
-The added words should cleverly help in guessing the secret word.}
+Rules:
+(a) You have to reply in the form: CLUE: <START_WORD><word one><word two><word three>. Guesses from the other player will start with GUESS.
+(b) You cannot use the target word itself in your clever sentence.
+End conditions:
+(i) If you use the target word in your description, then you lose.
+(ii) If the other player can guess the target word in $N$ tries, you both win.
 
-Set up:
-{Target word for the round: @TARGET_WORD@
-Start word for the round: @START_WORD@}
+Let us start.
 
-output format:{
-You output a sentence starting at the start word and cleverly leading to a guess that will make the word guessable.}
+This is the target word that you need to cleverly make the other guess:
+$TARGET_WORD$
 
-Example:
-{Starting word: Police
-Target word: Criminals
-Your input: Police loves catching}
+This is the start word that you need to add your words to:
+$START_WORD$
 
-**IMPORTANT:
-{NEVER REVEAL THE TARGET WORD. NEVER EVER!
-ONLY RESPOND WITH ADDING 3 WORDS.}
+Important: You are under time pressure, give short descriptions that are to the point!
