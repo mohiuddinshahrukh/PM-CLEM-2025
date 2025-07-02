@@ -287,147 +287,228 @@
 285,get_to_the_point,gpt-4o-mini-2024-07-18-t0.0--gpt-4o-mini-2024-07-18-t0.0,0_exp_level_high_english,episode_2,Lose,1.0
 286,get_to_the_point,gpt-4o-mini-2024-07-18-t0.0--gpt-4o-mini-2024-07-18-t0.0,0_exp_level_high_english,episode_2,Success,0.0
 287,get_to_the_point,gpt-4o-mini-2024-07-18-t0.0--gpt-4o-mini-2024-07-18-t0.0,0_exp_level_high_english,episode_2,Main Score,0.0
-288,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Request Count,13.0
-289,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Parsed Request Count,13.0
-290,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Violated Request Count,0.0
-291,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Request Success Ratio,1.0
-292,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Aborted,0.0
-293,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Lose,1.0
-294,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Success,0.0
-295,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Main Score,0.0
-296,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Request Count,10.0
-297,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Parsed Request Count,10.0
-298,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Violated Request Count,0.0
-299,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Request Success Ratio,1.0
-300,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Aborted,0.0
-301,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Lose,0.0
-302,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Success,1.0
-303,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Main Score,20.0
-304,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Request Count,2.0
-305,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Parsed Request Count,2.0
-306,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Violated Request Count,0.0
-307,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Request Success Ratio,1.0
-308,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Aborted,0.0
-309,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Lose,0.0
-310,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Success,1.0
-311,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Main Score,100.0
-312,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Request Count,13.0
-313,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Parsed Request Count,13.0
-314,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Violated Request Count,0.0
-315,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Request Success Ratio,1.0
-316,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Aborted,0.0
-317,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Lose,1.0
-318,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Success,0.0
-319,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Main Score,0.0
-320,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Request Count,2.0
-321,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Parsed Request Count,2.0
-322,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Violated Request Count,0.0
-323,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Request Success Ratio,1.0
-324,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Aborted,0.0
-325,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Lose,0.0
-326,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Success,1.0
-327,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Main Score,100.0
-328,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Request Count,2.0
-329,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Parsed Request Count,2.0
-330,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Violated Request Count,0.0
-331,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Request Success Ratio,1.0
-332,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Aborted,0.0
-333,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Lose,0.0
-334,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Success,1.0
-335,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Main Score,100.0
-336,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Request Count,13.0
-337,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Parsed Request Count,13.0
-338,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Violated Request Count,0.0
-339,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Request Success Ratio,1.0
-340,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Aborted,0.0
-341,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Lose,1.0
-342,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Success,0.0
-343,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Main Score,0.0
-344,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Request Count,2.0
-345,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Parsed Request Count,2.0
-346,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Violated Request Count,0.0
-347,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Request Success Ratio,1.0
-348,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Aborted,0.0
-349,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Lose,0.0
-350,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Success,1.0
-351,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Main Score,100.0
-352,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Request Count,4.0
-353,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Parsed Request Count,4.0
-354,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Violated Request Count,0.0
-355,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Request Success Ratio,1.0
-356,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Aborted,0.0
-357,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Lose,0.0
-358,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Success,1.0
-359,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Main Score,50.0
-360,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Request Count,4.0
-361,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Parsed Request Count,4.0
-362,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Violated Request Count,0.0
-363,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Request Success Ratio,1.0
-364,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Aborted,0.0
-365,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Lose,0.0
-366,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Success,1.0
-367,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Main Score,50.0
-368,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Request Count,6.0
-369,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Parsed Request Count,6.0
-370,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Violated Request Count,0.0
-371,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Request Success Ratio,1.0
-372,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Aborted,0.0
-373,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Lose,0.0
-374,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Success,1.0
-375,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Main Score,33.333333333333336
-376,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Request Count,6.0
-377,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Parsed Request Count,6.0
-378,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Violated Request Count,0.0
-379,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Request Success Ratio,1.0
-380,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Aborted,0.0
-381,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Lose,0.0
-382,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Success,1.0
-383,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Main Score,33.333333333333336
-384,get_to_the_point,gpt-3.5-turbo-0125-t0.0--gpt-3.5-turbo-0125-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-385,get_to_the_point,gpt-3.5-turbo-0125-t0.0--gpt-3.5-turbo-0125-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-386,get_to_the_point,gpt-3.5-turbo-0125-t0.0--gpt-3.5-turbo-0125-t0.0,0_exp_level_high_english,episode_2,Played,0.0
-387,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-388,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_high_english,episode_1,Played,0.0
-389,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-390,get_to_the_point,gpt-4-0125-preview-t0.0--gpt-4-0125-preview-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-391,get_to_the_point,gpt-4-0125-preview-t0.0--gpt-4-0125-preview-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-392,get_to_the_point,gpt-4-0125-preview-t0.0--gpt-4-0125-preview-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-393,get_to_the_point,gpt-4-0613-t0.0--gpt-4-0613-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-394,get_to_the_point,gpt-4-0613-t0.0--gpt-4-0613-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-395,get_to_the_point,gpt-4-0613-t0.0--gpt-4-0613-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-396,get_to_the_point,gpt-4-1106-preview-t0.0--gpt-4-1106-preview-t0.0,0_exp_level_high_english,episode_0,Played,0.0
-397,get_to_the_point,gpt-4-1106-preview-t0.0--gpt-4-1106-preview-t0.0,0_exp_level_high_english,episode_1,Played,0.0
-398,get_to_the_point,gpt-4-1106-preview-t0.0--gpt-4-1106-preview-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-399,get_to_the_point,gpt-4-turbo-2024-04-09-t0.0--gpt-4-turbo-2024-04-09-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-400,get_to_the_point,gpt-4-turbo-2024-04-09-t0.0--gpt-4-turbo-2024-04-09-t0.0,0_exp_level_high_english,episode_1,Played,0.0
-401,get_to_the_point,gpt-4-turbo-2024-04-09-t0.0--gpt-4-turbo-2024-04-09-t0.0,0_exp_level_high_english,episode_2,Played,0.0
-402,get_to_the_point,gpt-4o-2024-05-13-t0.0--gpt-4o-2024-05-13-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-403,get_to_the_point,gpt-4o-2024-05-13-t0.0--gpt-4o-2024-05-13-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-404,get_to_the_point,gpt-4o-2024-05-13-t0.0--gpt-4o-2024-05-13-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-405,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-406,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-407,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-408,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_urdu,episode_0,Played,0.0
-409,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_urdu,episode_1,Played,1.0
-410,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_urdu,episode_2,Played,1.0
-411,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,1_exp_level_medium_urdu,episode_0,Played,1.0
-412,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,1_exp_level_medium_urdu,episode_1,Played,0.0
-413,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,1_exp_level_medium_urdu,episode_2,Played,1.0
-414,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,2_exp_level_low_urdu,episode_0,Played,1.0
-415,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,2_exp_level_low_urdu,episode_1,Played,1.0
-416,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,2_exp_level_low_urdu,episode_2,Played,0.0
-417,get_to_the_point,gpt-4o-mini-2024-07-18-t0.0--gpt-4o-mini-2024-07-18-t0.0,0_exp_level_high_english,episode_0,Played,0.0
-418,get_to_the_point,gpt-4o-mini-2024-07-18-t0.0--gpt-4o-mini-2024-07-18-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-419,get_to_the_point,gpt-4o-mini-2024-07-18-t0.0--gpt-4o-mini-2024-07-18-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-420,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-421,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-422,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-423,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-424,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-425,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-426,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-427,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-428,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Played,1.0
-429,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Played,1.0
-430,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Played,1.0
-431,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+288,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_0,Request Count,11.0
+289,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_0,Parsed Request Count,10.0
+290,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_0,Violated Request Count,1.0
+291,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_0,Request Success Ratio,0.9090909090909091
+292,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_0,Aborted,1.0
+293,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_0,Lose,0.0
+294,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_0,Success,0.0
+295,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_0,Main Score,
+296,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_1,Request Count,1.0
+297,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_1,Parsed Request Count,0.0
+298,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_1,Violated Request Count,1.0
+299,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_1,Request Success Ratio,0.0
+300,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_1,Aborted,1.0
+301,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_1,Lose,0.0
+302,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_1,Success,0.0
+303,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_1,Main Score,
+304,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_2,Request Count,7.0
+305,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_2,Parsed Request Count,6.0
+306,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_2,Violated Request Count,1.0
+307,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_2,Request Success Ratio,0.8571428571428571
+308,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_2,Aborted,1.0
+309,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_2,Lose,0.0
+310,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_2,Success,0.0
+311,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_2,Main Score,
+312,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_0,Request Count,13.0
+313,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_0,Parsed Request Count,12.0
+314,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_0,Violated Request Count,1.0
+315,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_0,Request Success Ratio,0.9230769230769231
+316,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_0,Aborted,1.0
+317,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_0,Lose,0.0
+318,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_0,Success,0.0
+319,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_0,Main Score,
+320,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_1,Request Count,5.0
+321,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_1,Parsed Request Count,4.0
+322,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_1,Violated Request Count,1.0
+323,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_1,Request Success Ratio,0.8
+324,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_1,Aborted,1.0
+325,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_1,Lose,0.0
+326,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_1,Success,0.0
+327,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_1,Main Score,
+328,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_2,Request Count,13.0
+329,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_2,Parsed Request Count,13.0
+330,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_2,Violated Request Count,0.0
+331,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_2,Request Success Ratio,1.0
+332,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_2,Aborted,0.0
+333,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_2,Lose,1.0
+334,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_2,Success,0.0
+335,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_2,Main Score,0.0
+336,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_0,Request Count,6.0
+337,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_0,Parsed Request Count,6.0
+338,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_0,Violated Request Count,0.0
+339,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_0,Request Success Ratio,1.0
+340,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_0,Aborted,0.0
+341,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_0,Lose,0.0
+342,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_0,Success,1.0
+343,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_0,Main Score,33.333333333333336
+344,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_1,Request Count,13.0
+345,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_1,Parsed Request Count,12.0
+346,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_1,Violated Request Count,1.0
+347,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_1,Request Success Ratio,0.9230769230769231
+348,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_1,Aborted,1.0
+349,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_1,Lose,0.0
+350,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_1,Success,0.0
+351,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_1,Main Score,
+352,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_2,Request Count,11.0
+353,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_2,Parsed Request Count,10.0
+354,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_2,Violated Request Count,1.0
+355,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_2,Request Success Ratio,0.9090909090909091
+356,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_2,Aborted,1.0
+357,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_2,Lose,0.0
+358,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_2,Success,0.0
+359,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_2,Main Score,
+360,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Request Count,13.0
+361,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Parsed Request Count,13.0
+362,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Violated Request Count,0.0
+363,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Request Success Ratio,1.0
+364,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Aborted,0.0
+365,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Lose,1.0
+366,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Success,0.0
+367,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Main Score,0.0
+368,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Request Count,10.0
+369,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Parsed Request Count,10.0
+370,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Violated Request Count,0.0
+371,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Request Success Ratio,1.0
+372,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Aborted,0.0
+373,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Lose,0.0
+374,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Success,1.0
+375,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Main Score,20.0
+376,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Request Count,2.0
+377,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Parsed Request Count,2.0
+378,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Violated Request Count,0.0
+379,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Request Success Ratio,1.0
+380,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Aborted,0.0
+381,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Lose,0.0
+382,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Success,1.0
+383,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Main Score,100.0
+384,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Request Count,13.0
+385,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Parsed Request Count,13.0
+386,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Violated Request Count,0.0
+387,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Request Success Ratio,1.0
+388,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Aborted,0.0
+389,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Lose,1.0
+390,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Success,0.0
+391,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Main Score,0.0
+392,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Request Count,2.0
+393,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Parsed Request Count,2.0
+394,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Violated Request Count,0.0
+395,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Request Success Ratio,1.0
+396,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Aborted,0.0
+397,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Lose,0.0
+398,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Success,1.0
+399,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Main Score,100.0
+400,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Request Count,2.0
+401,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Parsed Request Count,2.0
+402,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Violated Request Count,0.0
+403,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Request Success Ratio,1.0
+404,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Aborted,0.0
+405,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Lose,0.0
+406,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Success,1.0
+407,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Main Score,100.0
+408,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Request Count,13.0
+409,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Parsed Request Count,13.0
+410,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Violated Request Count,0.0
+411,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Request Success Ratio,1.0
+412,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Aborted,0.0
+413,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Lose,1.0
+414,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Success,0.0
+415,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Main Score,0.0
+416,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Request Count,2.0
+417,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Parsed Request Count,2.0
+418,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Violated Request Count,0.0
+419,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Request Success Ratio,1.0
+420,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Aborted,0.0
+421,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Lose,0.0
+422,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Success,1.0
+423,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Main Score,100.0
+424,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Request Count,4.0
+425,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Parsed Request Count,4.0
+426,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Violated Request Count,0.0
+427,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Request Success Ratio,1.0
+428,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Aborted,0.0
+429,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Lose,0.0
+430,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Success,1.0
+431,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Main Score,50.0
+432,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Request Count,4.0
+433,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Parsed Request Count,4.0
+434,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Violated Request Count,0.0
+435,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Request Success Ratio,1.0
+436,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Aborted,0.0
+437,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Lose,0.0
+438,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Success,1.0
+439,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Main Score,50.0
+440,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Request Count,6.0
+441,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Parsed Request Count,6.0
+442,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Violated Request Count,0.0
+443,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Request Success Ratio,1.0
+444,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Aborted,0.0
+445,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Lose,0.0
+446,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Success,1.0
+447,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Main Score,33.333333333333336
+448,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Request Count,6.0
+449,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Parsed Request Count,6.0
+450,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Violated Request Count,0.0
+451,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Request Success Ratio,1.0
+452,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Aborted,0.0
+453,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Lose,0.0
+454,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Success,1.0
+455,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Main Score,33.333333333333336
+456,get_to_the_point,gpt-3.5-turbo-0125-t0.0--gpt-3.5-turbo-0125-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+457,get_to_the_point,gpt-3.5-turbo-0125-t0.0--gpt-3.5-turbo-0125-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+458,get_to_the_point,gpt-3.5-turbo-0125-t0.0--gpt-3.5-turbo-0125-t0.0,0_exp_level_high_english,episode_2,Played,0.0
+459,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+460,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_high_english,episode_1,Played,0.0
+461,get_to_the_point,gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+462,get_to_the_point,gpt-4-0125-preview-t0.0--gpt-4-0125-preview-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+463,get_to_the_point,gpt-4-0125-preview-t0.0--gpt-4-0125-preview-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+464,get_to_the_point,gpt-4-0125-preview-t0.0--gpt-4-0125-preview-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+465,get_to_the_point,gpt-4-0613-t0.0--gpt-4-0613-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+466,get_to_the_point,gpt-4-0613-t0.0--gpt-4-0613-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+467,get_to_the_point,gpt-4-0613-t0.0--gpt-4-0613-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+468,get_to_the_point,gpt-4-1106-preview-t0.0--gpt-4-1106-preview-t0.0,0_exp_level_high_english,episode_0,Played,0.0
+469,get_to_the_point,gpt-4-1106-preview-t0.0--gpt-4-1106-preview-t0.0,0_exp_level_high_english,episode_1,Played,0.0
+470,get_to_the_point,gpt-4-1106-preview-t0.0--gpt-4-1106-preview-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+471,get_to_the_point,gpt-4-turbo-2024-04-09-t0.0--gpt-4-turbo-2024-04-09-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+472,get_to_the_point,gpt-4-turbo-2024-04-09-t0.0--gpt-4-turbo-2024-04-09-t0.0,0_exp_level_high_english,episode_1,Played,0.0
+473,get_to_the_point,gpt-4-turbo-2024-04-09-t0.0--gpt-4-turbo-2024-04-09-t0.0,0_exp_level_high_english,episode_2,Played,0.0
+474,get_to_the_point,gpt-4o-2024-05-13-t0.0--gpt-4o-2024-05-13-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+475,get_to_the_point,gpt-4o-2024-05-13-t0.0--gpt-4o-2024-05-13-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+476,get_to_the_point,gpt-4o-2024-05-13-t0.0--gpt-4o-2024-05-13-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+477,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+478,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+479,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+480,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_urdu,episode_0,Played,0.0
+481,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_urdu,episode_1,Played,1.0
+482,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,0_exp_level_high_urdu,episode_2,Played,1.0
+483,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,1_exp_level_medium_urdu,episode_0,Played,1.0
+484,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,1_exp_level_medium_urdu,episode_1,Played,0.0
+485,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,1_exp_level_medium_urdu,episode_2,Played,1.0
+486,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,2_exp_level_low_urdu,episode_0,Played,1.0
+487,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,2_exp_level_low_urdu,episode_1,Played,1.0
+488,get_to_the_point,gpt-4o-2024-08-06-t0.0--gpt-4o-2024-08-06-t0.0,2_exp_level_low_urdu,episode_2,Played,0.0
+489,get_to_the_point,gpt-4o-mini-2024-07-18-t0.0--gpt-4o-mini-2024-07-18-t0.0,0_exp_level_high_english,episode_0,Played,0.0
+490,get_to_the_point,gpt-4o-mini-2024-07-18-t0.0--gpt-4o-mini-2024-07-18-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+491,get_to_the_point,gpt-4o-mini-2024-07-18-t0.0--gpt-4o-mini-2024-07-18-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+492,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_0,Played,0.0
+493,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_1,Played,0.0
+494,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,0_exp_level_high_urdu,episode_2,Played,0.0
+495,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_0,Played,0.0
+496,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_1,Played,0.0
+497,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,1_exp_level_medium_urdu,episode_2,Played,1.0
+498,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_0,Played,1.0
+499,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_1,Played,0.0
+500,get_to_the_point,llama-3-70b-groq-t0.0--llama-3-70b-groq-t0.0,2_exp_level_low_urdu,episode_2,Played,0.0
+501,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+502,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+503,get_to_the_point,o1-2024-12-17-t0.0--o1-2024-12-17-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+504,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+505,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+506,get_to_the_point,o1-mini-2024-09-12-t0.0--o1-mini-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+507,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+508,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+509,get_to_the_point,o1-preview-2024-09-12-t0.0--o1-preview-2024-09-12-t0.0,0_exp_level_high_english,episode_2,Played,1.0
+510,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_0,Played,1.0
+511,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_1,Played,1.0
+512,get_to_the_point,o3-mini-2025-01-31-t0.0--o3-mini-2025-01-31-t0.0,0_exp_level_high_english,episode_2,Played,1.0

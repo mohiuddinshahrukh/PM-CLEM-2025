@@ -1,0 +1,84 @@
+
+\documentclass{article}
+\usepackage{colortbl}
+\usepackage{makecell}
+\usepackage{multirow}
+\usepackage{supertabular}
+
+\begin{document}
+
+\newcounter{utterance}
+
+\twocolumn
+
+{ \footnotesize  \setcounter{utterance}{1}
+\setlength{\tabcolsep}{0pt}
+\begin{supertabular}{c@{$\;$}|p{.15\linewidth}@{}p{.15\linewidth}p{.15\linewidth}p{.15\linewidth}p{.15\linewidth}p{.15\linewidth}}
+
+    \# & $\;$A & \multicolumn{4}{c}{Game Master} & $\;\:$B\\
+    \hline 
+
+    \theutterance \stepcounter{utterance}  
+
+    & & \multicolumn{4}{p{0.6\linewidth}}{\cellcolor[rgb]{0.9,0.9,0.9}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [A$\langle$GM]}  
+	 آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک ہوشیار جملہ بنانا ہے جو دوسرے کھلاڑی کو ہدفی لفظ تک پہنچائے۔\\ \tt \\ \tt ### قواعد:\\ \tt (الف) آپ کو اس شکل میں جواب دینا ہوگا:  \\ \tt **CLUE:** <آغاز والا لفظ + 3 اضافی الفاظ>  \\ \tt دوسرے کھلاڑی کی طرف سے اندازے **GUESS** سے شروع ہوں گے۔  \\ \tt (ب) آپ اپنے جملے میں ہدفی لفظ کا براہ راست استعمال نہیں کر سکتے۔\\ \tt \\ \tt ---\\ \tt \\ \tt ### اختتامی حالات:\\ \tt (اول) اگر آپ اپنے بیان میں ہدفی لفظ استعمال کرلیں تو آپ ہار جائیں گے۔  \\ \tt (دوم) اگر دوسرا کھلاڑی 7 کوششوں میں ہدفی لفظ درست اندازہ کر لے تو آپ دونوں جیت جائیں گے۔\\ \tt \\ \tt ---\\ \tt \\ \tt چلیں شروع کریں۔\\ \tt \\ \tt ---\\ \tt \\ \tt یہ وہ ہدفی لفظ ہے جس کا اندازہ آپ کو دوسرے کھلاڑی سے کروانا ہے:  \\ \tt **اہم**\\ \tt \\ \tt ---\\ \tt \\ \tt یہ آغاز والا لفظ ہے جس میں آپ نے تین الفاظ کا اضافہ کرنا ہے:  \\ \tt **لازمی**\\ \tt \\ \tt ---\\ \tt \\ \tt **اہم:** آپ وقت کے دباؤ میں ہیں، مختصر اور جامع جملے بنائیں!  \\ \tt **قواعد کی مکمل پابندی کریں!!!**\\ \tt  
+	  } 
+	   } 
+	   } 
+	 & \\ 
+ 
+
+    \theutterance \stepcounter{utterance}  
+
+    & & \multicolumn{4}{p{0.6\linewidth}}{\cellcolor[rgb]{0.9,0.9,0.9}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [A$\langle$GM]}  
+	 لازمی 
+	  } 
+	   } 
+	   } 
+	 & \\ 
+ 
+
+    \theutterance \stepcounter{utterance}  
+
+    & \multicolumn{4}{p{0.6\linewidth}}{\cellcolor[rgb]{0.8,1,0.9}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [A$\rangle$GM]}  
+	 **CLUE:** لازمی ضروری اہمیت دی \\ \tt \\ \tt (Guess away!) 
+	  } 
+	   } 
+	   } 
+	 & & \\ 
+ 
+
+    \theutterance \stepcounter{utterance}  
+
+    & & & \multicolumn{2}{p{0.3\linewidth}}{\cellcolor[rgb]{0.95,0.95,0.95}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [GM$|$GM]}  
+	 abort game 
+	  } 
+	   } 
+	   } 
+	 & & \\ 
+ 
+
+    \theutterance \stepcounter{utterance}  
+
+    & & & \multicolumn{2}{p{0.3\linewidth}}{\cellcolor[rgb]{0.95,0.95,0.95}{%
+	\makecell[{{p{\linewidth}}}]{% 
+	  \tt {\tiny [GM$|$GM]}  
+	 abort game 
+	  } 
+	   } 
+	   } 
+	 & & \\ 
+ 
+
+\end{supertabular}
+}
+
+\end{document}

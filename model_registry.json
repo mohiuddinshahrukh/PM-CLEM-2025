@@ -8,6 +8,10 @@
     "parameters": "27B",
     "languages": [
       "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
       "de"
     ],
     "context_size": "100k",
@@ -17,6 +21,604 @@
         "single_image": true,
         "multiple_images": true,
         "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama-3-70b-groq",
+    "model_id": "llama3-70b-8192",
+    "backend": "openai_compatible",
+    "release_date": "2025-04-20",
+    "open_weight": false,
+    "parameters": "70B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "8k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "whisper-large-v3",
+    "model_id": "whisper-large-v3",
+    "backend": "audio_transcription",
+    "release_date": "2025-01-05",
+    "open_weight": false,
+    "parameters": "Unknown",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "448 tokens",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": true,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama-prompt-guard-2-22m",
+    "model_id": "meta-llama/llama-prompt-guard-2-22m",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-06",
+    "open_weight": false,
+    "parameters": "22M",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "512 tokens",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "compound-beta-mini",
+    "model_id": "compound-beta-mini",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-07",
+    "open_weight": false,
+    "parameters": "Unknown",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "128k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "qwen-qwq-32b",
+    "model_id": "qwen-qwq-32b",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-08",
+    "open_weight": false,
+    "parameters": "32B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "128k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama-guard-4-12b",
+    "model_id": "meta-llama/llama-guard-4-12b",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-09",
+    "open_weight": false,
+    "parameters": "12B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "128k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "whisper-large-v3-turbo",
+    "model_id": "whisper-large-v3-turbo",
+    "backend": "audio_transcription",
+    "release_date": "2025-01-10",
+    "open_weight": false,
+    "parameters": "Unknown",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "448 tokens",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": true,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama-3.3-70b-versatile",
+    "model_id": "llama-3.3-70b-versatile",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-11",
+    "open_weight": false,
+    "parameters": "70B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "128k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama3-8b-8192",
+    "model_id": "llama3-8b-8192",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-12",
+    "open_weight": false,
+    "parameters": "8B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "8k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "deepseek-r1-distill-llama-70b",
+    "model_id": "deepseek-r1-distill-llama-70b",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-13",
+    "open_weight": false,
+    "parameters": "70B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "128k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama-3.1-8b-instant",
+    "model_id": "llama-3.1-8b-instant",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-14",
+    "open_weight": false,
+    "parameters": "8B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "128k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "mistral-saba-24b",
+    "model_id": "mistral-saba-24b",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-15",
+    "open_weight": false,
+    "parameters": "24B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "32k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "allam-2-7b",
+    "model_id": "allam-2-7b",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-16",
+    "open_weight": false,
+    "parameters": "7B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "4k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "qwen3-32b",
+    "model_id": "qwen/qwen3-32b",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-17",
+    "open_weight": false,
+    "parameters": "32B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "128k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama-4-maverick-17b",
+    "model_id": "meta-llama/llama-4-maverick-17b-128e-instruct",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-18",
+    "open_weight": false,
+    "parameters": "17B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "8k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "distil-whisper-large-v3-en",
+    "model_id": "distil-whisper-large-v3-en",
+    "backend": "audio_transcription",
+    "release_date": "2025-01-19",
+    "open_weight": false,
+    "parameters": "Unknown",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "448 tokens",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": true,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama-prompt-guard-2-86m",
+    "model_id": "meta-llama/llama-prompt-guard-2-86m",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-20",
+    "open_weight": false,
+    "parameters": "86M",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "512 tokens",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama-4-scout-17b",
+    "model_id": "meta-llama/llama-4-scout-17b-16e-instruct",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-21",
+    "open_weight": false,
+    "parameters": "17B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "8k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "llama3-70b-8192",
+    "model_id": "llama3-70b-8192",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-22",
+    "open_weight": false,
+    "parameters": "70B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "8k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "compound-beta",
+    "model_id": "compound-beta",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-23",
+    "open_weight": false,
+    "parameters": "Unknown",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "128k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "playai-tts-arabic",
+    "model_id": "playai-tts-arabic",
+    "backend": "text_to_speech",
+    "release_date": "2025-01-24",
+    "open_weight": false,
+    "parameters": "Unknown",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "8k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": true,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "gemma2-9b-it",
+    "model_id": "gemma2-9b-it",
+    "backend": "openai_compatible",
+    "release_date": "2025-01-25",
+    "open_weight": true,
+    "parameters": "9B",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "8k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": false,
+        "video": false
+      }
+    }
+  },
+  {
+    "model_name": "playai-tts",
+    "model_id": "playai-tts",
+    "backend": "text_to_speech",
+    "release_date": "2025-01-26",
+    "open_weight": false,
+    "parameters": "Unknown",
+    "languages": [
+      "en",
+      "ur",
+      "hi",
+      "ar",
+      "fr",
+      "de"
+    ],
+    "context_size": "8k",
+    "license": {},
+    "model_config": {
+      "multimodality": {
+        "single_image": false,
+        "multiple_images": false,
+        "audio": true,
         "video": false
       }
     }

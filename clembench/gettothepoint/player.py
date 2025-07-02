@@ -12,7 +12,6 @@ logger = logging.getLogger(__name__)
 class Seeker(Player):
     def __init__(self, model: Model, name: str):
         super().__init__(model, name)
-        self._custom_response = []
 
     def _custom_response(self, context: Dict) -> str:
         pass
@@ -24,4 +23,3 @@ class Helper(Player):
 
     def __init__(self, model: Model, name: str):
         super().__init__(model, name)
-        self._custom_response = []

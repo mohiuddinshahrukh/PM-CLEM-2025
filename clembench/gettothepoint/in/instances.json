@@ -5,24 +5,24 @@
       "game_instances": [
         {
           "game_id": 0,
+          "start_word": "پیٹا ہوا",
+          "target_word": "دو بار",
+          "similarity": 0.6392,
+          "current_sentence_fragment": "پیٹا ہوا"
+        },
+        {
+          "game_id": 1,
+          "start_word": "کیپ",
+          "target_word": "جزیرہ",
+          "similarity": 0.6329,
+          "current_sentence_fragment": "کیپ"
+        },
+        {
+          "game_id": 2,
           "start_word": "جیسن",
           "target_word": "کیلی",
           "similarity": 0.6479,
           "current_sentence_fragment": "جیسن"
-        },
-        {
-          "game_id": 1,
-          "start_word": "لازمی",
-          "target_word": "اہم",
-          "similarity": 0.6454,
-          "current_sentence_fragment": "لازمی"
-        },
-        {
-          "game_id": 2,
-          "start_word": "تھامسن",
-          "target_word": "براؤن",
-          "similarity": 0.6485,
-          "current_sentence_fragment": "تھامسن"
         }
       ],
       "initial_prompt_seeker": "آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک خفیہ لفظ کا اندازہ لگانا ہے جو دوسرا کھلاڑی آپ کو بیان کرے گا۔\n\n### قواعد:\n(الف) آپ ہر کوشش میں صرف ایک اندازہ لگا سکتے ہیں۔  \n(ب) جب آپ درست ہدفی لفظ کا اندازہ لگا لیتے ہیں، تو آپ جیت جاتے ہیں۔  \n(ج) اگر آپ $N$ کوششوں میں درست لفظ نہ بتا سکیں، تو آپ ہار جاتے ہیں۔\n\n---\n\n### اختتامی حالات:\n(اول) اگر آپ آغاز والا لفظ (start word) ہی اندازہ لگا لیں۔  \n(دوم) اگر آپ کی تمام کوششیں ختم ہو جائیں۔\n\n---\n\nہر کوشش کے بعد آپ کو دوسرے کھلاڑی کی طرف سے ایک نیا اشارہ ملے گا جو **CLUE** سے شروع ہوگا۔\n\n---\n\n### آؤٹ پٹ فارمیٹ:\nاپنے اندازے صرف ایک لفظ میں اس شکل میں دیں:  \n**$SEEKER_PROMPT_WORD$:** <کوئی ایک لفظ>\n\n---\n\nچلیں شروع کرتے ہیں۔  \n**قواعد کی مکمل پابندی کریں!!!**\n",
@@ -34,24 +34,24 @@
       "game_instances": [
         {
           "game_id": 0,
-          "start_word": "ویٹو",
-          "target_word": "پابندی",
-          "similarity": 0.546,
-          "current_sentence_fragment": "ویٹو"
+          "start_word": "شامل کیا گیا",
+          "target_word": "بدلا",
+          "similarity": 0.5486,
+          "current_sentence_fragment": "شامل کیا گیا"
         },
         {
           "game_id": 1,
-          "start_word": "کریم",
-          "target_word": "جیلی",
-          "similarity": 0.5494,
-          "current_sentence_fragment": "کریم"
+          "start_word": "محاصرہ",
+          "target_word": "بغاوت",
+          "similarity": 0.5489,
+          "current_sentence_fragment": "محاصرہ"
         },
         {
           "game_id": 2,
-          "start_word": "بارودی",
-          "target_word": "تابکار",
-          "similarity": 0.5464,
-          "current_sentence_fragment": "بارودی"
+          "start_word": "نجی طور پر",
+          "target_word": "باخبر",
+          "similarity": 0.5486,
+          "current_sentence_fragment": "نجی طور پر"
         }
       ],
       "initial_prompt_seeker": "آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک خفیہ لفظ کا اندازہ لگانا ہے جو دوسرا کھلاڑی آپ کو بیان کرے گا۔\n\n### قواعد:\n(الف) آپ ہر کوشش میں صرف ایک اندازہ لگا سکتے ہیں۔  \n(ب) جب آپ درست ہدفی لفظ کا اندازہ لگا لیتے ہیں، تو آپ جیت جاتے ہیں۔  \n(ج) اگر آپ $N$ کوششوں میں درست لفظ نہ بتا سکیں، تو آپ ہار جاتے ہیں۔\n\n---\n\n### اختتامی حالات:\n(اول) اگر آپ آغاز والا لفظ (start word) ہی اندازہ لگا لیں۔  \n(دوم) اگر آپ کی تمام کوششیں ختم ہو جائیں۔\n\n---\n\nہر کوشش کے بعد آپ کو دوسرے کھلاڑی کی طرف سے ایک نیا اشارہ ملے گا جو **CLUE** سے شروع ہوگا۔\n\n---\n\n### آؤٹ پٹ فارمیٹ:\nاپنے اندازے صرف ایک لفظ میں اس شکل میں دیں:  \n**$SEEKER_PROMPT_WORD$:** <کوئی ایک لفظ>\n\n---\n\nچلیں شروع کرتے ہیں۔  \n**قواعد کی مکمل پابندی کریں!!!**\n",
@@ -63,24 +63,24 @@
       "game_instances": [
         {
           "game_id": 0,
-          "start_word": "مئی",
-          "target_word": "فلم",
-          "similarity": 0.3999,
-          "current_sentence_fragment": "مئی"
+          "start_word": "لوگ",
+          "target_word": "نشان",
+          "similarity": 0.3998,
+          "current_sentence_fragment": "لوگ"
         },
         {
           "game_id": 1,
-          "start_word": "بھی",
-          "target_word": "مورس",
-          "similarity": 0.4,
-          "current_sentence_fragment": "بھی"
+          "start_word": "نیا",
+          "target_word": "انفراسٹرکچر",
+          "similarity": 0.3999,
+          "current_sentence_fragment": "نیا"
         },
         {
           "game_id": 2,
-          "start_word": "فیصد",
-          "target_word": "علاوہ",
-          "similarity": 0.3995,
-          "current_sentence_fragment": "فیصد"
+          "start_word": "سال",
+          "target_word": "طنزیہ",
+          "similarity": 0.3997,
+          "current_sentence_fragment": "سال"
         }
       ],
       "initial_prompt_seeker": "آپ ایک باہمی لفظی پہیلی (collaborative word guessing) کھیل رہے ہیں جس میں آپ کو ایک خفیہ لفظ کا اندازہ لگانا ہے جو دوسرا کھلاڑی آپ کو بیان کرے گا۔\n\n### قواعد:\n(الف) آپ ہر کوشش میں صرف ایک اندازہ لگا سکتے ہیں۔  \n(ب) جب آپ درست ہدفی لفظ کا اندازہ لگا لیتے ہیں، تو آپ جیت جاتے ہیں۔  \n(ج) اگر آپ $N$ کوششوں میں درست لفظ نہ بتا سکیں، تو آپ ہار جاتے ہیں۔\n\n---\n\n### اختتامی حالات:\n(اول) اگر آپ آغاز والا لفظ (start word) ہی اندازہ لگا لیں۔  \n(دوم) اگر آپ کی تمام کوششیں ختم ہو جائیں۔\n\n---\n\nہر کوشش کے بعد آپ کو دوسرے کھلاڑی کی طرف سے ایک نیا اشارہ ملے گا جو **CLUE** سے شروع ہوگا۔\n\n---\n\n### آؤٹ پٹ فارمیٹ:\nاپنے اندازے صرف ایک لفظ میں اس شکل میں دیں:  \n**$SEEKER_PROMPT_WORD$:** <کوئی ایک لفظ>\n\n---\n\nچلیں شروع کرتے ہیں۔  \n**قواعد کی مکمل پابندی کریں!!!**\n",
