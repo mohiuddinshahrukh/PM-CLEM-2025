@@ -7,7 +7,7 @@
   "$TARGET_WORD$": "'$TARGET_WORD$'",
   "$HELPER_PROMPT_WORD$": "$HELPER_PROMPT_WORD$",
   "$SEEKER_PROMPT_WORD$": "$SEEKER_PROMPT_WORD$",
-  "language": "urdu",
+  "language": "english",
   "game_name": "get to the point",
   "levels": [
     "high",

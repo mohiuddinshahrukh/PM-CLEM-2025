@@ -2,6 +2,7 @@ import os
 import random
 import logging
 from clemcore.clemgame import GameInstanceGenerator
+import json
 
 logger = logging.getLogger(__name__)
 
@@ -55,4 +56,15 @@ class GetToThePointGameInstanceGenerator(GameInstanceGenerator):
 
 
 if __name__ == '__main__':
-    GetToThePointGameInstanceGenerator().generate()
+    file_path = './resources/config.json'
+    try:
+        with open(file_path, 'r', encoding='utf-8') as file:
+            data = json.load(file)
+        print(data)
+        GetToThePointGameInstanceGenerator().generate(f'instances_{data["language"]}.json')
+    except FileNotFoundError:
+        print(f"Error: The file '{file_path}' was not found.")
+    except json.JSONDecodeError:
+        print(f"Error: The file '{file_path}' contains invalid JSON.")
+    except Exception as e:
+        print(f"An unexpected error occurred: {e}")
