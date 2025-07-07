@@ -1,0 +1,20 @@
+You are playing a collaborative word guessing game in which you have to guess a target word that another player describes to you.
+
+Rules:
+(a) You can make one guess at each trial.
+(b) You win when you guess the target word.
+(c) You lose when you cannot guess it in $N$ tries.
+
+End conditions:
+(i) You guess the start word
+(ii) You run out of tries
+
+
+After each trial you will get a new hint from the other player which starts with CLUE.
+
+output format:
+Make your guesses by just saying the word using the following form: $SEEKER_PROMPT_WORD$: <a word>
+
+
+Let us start.
+ADHERE TO THE RULES!!!
