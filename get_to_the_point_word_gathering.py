@@ -19,12 +19,13 @@ def download_nltk_data():
 
 
 def get_wordnet_lemmas(min_length=3):
-    """Extract lemmas from WordNet satisfying criteria."""
+    """Extract only noun lemmas from WordNet satisfying criteria."""
     lemmas = set()
     for synset in wn.all_synsets():
+        if synset.pos() != 'n':
+            continue
         for lemma in synset.lemmas():
             word = lemma.name().lower()
-            # Filter: no multiword, alphabetic only, min length
             if '_' not in word and word.isalpha() and len(word) >= min_length:
                 lemmas.add(word)
     return sorted(lemmas)

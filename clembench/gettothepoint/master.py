@@ -1,9 +1,11 @@
 from dataclasses import dataclass
 from typing import Dict, Tuple, List, Union
 import logging
+import os
 import numpy as np
+import json
 
-from clemcore.backends import Model
+from clemcore.backends import Model, CustomResponseModel, ModelSpec
 from clemcore.clemgame import (GameSpec, GameMaster, GameBenchmark, Player, DialogueGameMaster, GameScorer,
                                GameError, ParseError)
 from clemcore.clemgame.master import RuleViolationError
@@ -12,6 +14,7 @@ from clemcore.clemgame.metrics import METRIC_ABORTED, METRIC_SUCCESS, METRIC_LOS
     METRIC_REQUEST_COUNT_VIOLATED, METRIC_REQUEST_COUNT_PARSED, BENCH_SCORE
 
 from player import Seeker, Helper
+from clemcore.utils import file_utils
 
 logger = logging.getLogger(__name__)
 
@@ -38,6 +41,7 @@ class GetToThePoint(DialogueGameMaster):
     def __init__(self, game_name: str, game_path: str, experiment: Dict, player_models: List[Model]):
         super().__init__(game_name, game_path, experiment, player_models)
         self.configurations = self.load_json('./resources/config.json')
+        # self.game_instance =
 
     def _on_setup(self, **game_instance):
 
@@ -179,3 +183,33 @@ class GetToThePointGameBenchmark(GameBenchmark):
 
     def create_game_scorer(self, experiment: Dict, game_instance: Dict) -> GameScorer:
         return GetToThePointGameScorer(self.game_name, experiment, game_instance)
+
+
+def main():
+    # select one experiment and instance
+    # Need to make changes here, master shouldn't have access to instances.json file.
+
+    file_path = './resources/config.json'
+    try:
+        with open(file_path, 'r', encoding='utf-8') as file:
+            data = json.load(file)
+            game_path = os.path.dirname(os.path.abspath(__file__))
+            experiments = file_utils.load_json(f"in/instances_{data['language']}.json", game_path)
+            experiment_1 = experiments["experiments"][0]
+            game_1 = experiment_1["game_instances"][0]
+            helper_model = CustomResponseModel(ModelSpec.from_name("mock"))
+            seeker_model = CustomResponseModel(ModelSpec.from_name("programmatic"))
+            master = GetToThePoint("get_to_the_point", game_path, experiment_1, [helper_model, seeker_model])
+            master.setup(**game_1)
+            master.play()
+
+    except FileNotFoundError:
+        print(f"Error: The file '{file_path}' was not found.")
+    except json.JSONDecodeError:
+        print(f"Error: The file '{file_path}' contains invalid JSON.")
+    except Exception as e:
+        print(f"An unexpected error occurred: {e}")
+
+
+if __name__ == '__main__':
+    main()

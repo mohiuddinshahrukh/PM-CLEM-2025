@@ -1,3 +1,4 @@
+//Config.JSON file
 {
   "n_instances": 3,
   "n_experiments": 3,
