@@ -1,5 +1,5 @@
 {
-  "low": [
+  "hard": [
     {
       "start": "first",
       "target": "manhattan",
@@ -119199,7 +119199,7 @@
       "level": "medium"
     }
   ],
-  "high": [
+  "easy": [
     {
       "start": "first",
       "target": "present",
