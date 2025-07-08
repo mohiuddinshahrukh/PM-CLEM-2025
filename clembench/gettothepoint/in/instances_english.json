@@ -1,28 +1,40 @@
 {
   "experiments": [
     {
-      "name": "exp_level_high_english",
+      "name": "exp_level_easy_english",
       "game_instances": [
         {
           "game_id": 0,
-          "start_word": "commanding",
-          "target_word": "battalion",
-          "similarity": 0.6473,
-          "current_sentence_fragment": "commanding"
+          "start_word": "glare",
+          "target_word": "blinking",
+          "similarity": 0.6105,
+          "current_sentence_fragment": "glare",
+          "game_regex": {
+            "SEEKER_PROMPT_WORD": "GUESS",
+            "HELPER_PROMPT_WORD": "CLUE"
+          }
         },
         {
           "game_id": 1,
-          "start_word": "cosmopolitan",
-          "target_word": "vibrant",
-          "similarity": 0.6325,
-          "current_sentence_fragment": "cosmopolitan"
+          "start_word": "kidney",
+          "target_word": "spleen",
+          "similarity": 0.6376,
+          "current_sentence_fragment": "kidney",
+          "game_regex": {
+            "SEEKER_PROMPT_WORD": "GUESS",
+            "HELPER_PROMPT_WORD": "CLUE"
+          }
         },
         {
           "game_id": 2,
-          "start_word": "ousting",
-          "target_word": "overthrow",
-          "similarity": 0.6419,
-          "current_sentence_fragment": "ousting"
+          "start_word": "symbolism",
+          "target_word": "realism",
+          "similarity": 0.6226,
+          "current_sentence_fragment": "symbolism",
+          "game_regex": {
+            "SEEKER_PROMPT_WORD": "GUESS",
+            "HELPER_PROMPT_WORD": "CLUE"
+          }
         }
       ],
       "initial_prompt_seeker": "You are playing a collaborative word guessing game in which you have to guess a target word that another player describes to you.\n\nRules:\n(a) You can make one guess at each trial.\n(b) You win when you guess the target word.\n(c) You lose when you cannot guess it in $N$ tries.\n\nEnd conditions:\n(i) You guess the start word\n(ii) You run out of tries\n\n\nAfter each trial you will get a new hint from the other player which starts with CLUE.\n\noutput format:\nMake your guesses by just saying the word using the following form: $SEEKER_PROMPT_WORD$: <a word>\n\n\nLet us start.\nADHERE TO THE RULES!!!",
@@ -34,24 +46,36 @@
       "game_instances": [
         {
           "game_id": 0,
-          "start_word": "checked",
-          "target_word": "kept",
-          "similarity": 0.5439,
-          "current_sentence_fragment": "checked"
+          "start_word": "lessening",
+          "target_word": "impediment",
+          "similarity": 0.542,
+          "current_sentence_fragment": "lessening",
+          "game_regex": {
+            "SEEKER_PROMPT_WORD": "GUESS",
+            "HELPER_PROMPT_WORD": "CLUE"
+          }
         },
         {
           "game_id": 1,
-          "start_word": "originally",
-          "target_word": "contained",
-          "similarity": 0.5499,
-          "current_sentence_fragment": "originally"
+          "start_word": "arithmetic",
+          "target_word": "equation",
+          "similarity": 0.5495,
+          "current_sentence_fragment": "arithmetic",
+          "game_regex": {
+            "SEEKER_PROMPT_WORD": "GUESS",
+            "HELPER_PROMPT_WORD": "CLUE"
+          }
         },
         {
           "game_id": 2,
-          "start_word": "arthur",
-          "target_word": "earl",
-          "similarity": 0.5482,
-          "current_sentence_fragment": "arthur"
+          "start_word": "benchmark",
+          "target_word": "indicator",
+          "similarity": 0.5465,
+          "current_sentence_fragment": "benchmark",
+          "game_regex": {
+            "SEEKER_PROMPT_WORD": "GUESS",
+            "HELPER_PROMPT_WORD": "CLUE"
+          }
         }
       ],
       "initial_prompt_seeker": "You are playing a collaborative word guessing game in which you have to guess a target word that another player describes to you.\n\nRules:\n(a) You can make one guess at each trial.\n(b) You win when you guess the target word.\n(c) You lose when you cannot guess it in $N$ tries.\n\nEnd conditions:\n(i) You guess the start word\n(ii) You run out of tries\n\n\nAfter each trial you will get a new hint from the other player which starts with CLUE.\n\noutput format:\nMake your guesses by just saying the word using the following form: $SEEKER_PROMPT_WORD$: <a word>\n\n\nLet us start.\nADHERE TO THE RULES!!!",
@@ -59,28 +83,40 @@
       "maximum_seeker_guesses": 3
     },
     {
-      "name": "exp_level_low_english",
+      "name": "exp_level_hard_english",
       "game_instances": [
         {
           "game_id": 0,
-          "start_word": "opposed",
-          "target_word": "extremely",
-          "similarity": 0.4,
-          "current_sentence_fragment": "opposed"
+          "start_word": "rama",
+          "target_word": "castile",
+          "similarity": 0.3966,
+          "current_sentence_fragment": "rama",
+          "game_regex": {
+            "SEEKER_PROMPT_WORD": "GUESS",
+            "HELPER_PROMPT_WORD": "CLUE"
+          }
         },
         {
           "game_id": 1,
-          "start_word": "feast",
-          "target_word": "farewell",
-          "similarity": 0.3999,
-          "current_sentence_fragment": "feast"
+          "start_word": "refinery",
+          "target_word": "extraction",
+          "similarity": 0.3995,
+          "current_sentence_fragment": "refinery",
+          "game_regex": {
+            "SEEKER_PROMPT_WORD": "GUESS",
+            "HELPER_PROMPT_WORD": "CLUE"
+          }
         },
         {
           "game_id": 2,
-          "start_word": "assistance",
-          "target_word": "pentagon",
-          "similarity": 0.3997,
-          "current_sentence_fragment": "assistance"
+          "start_word": "soccer",
+          "target_word": "years",
+          "similarity": 0.3994,
+          "current_sentence_fragment": "soccer",
+          "game_regex": {
+            "SEEKER_PROMPT_WORD": "GUESS",
+            "HELPER_PROMPT_WORD": "CLUE"
+          }
         }
       ],
       "initial_prompt_seeker": "You are playing a collaborative word guessing game in which you have to guess a target word that another player describes to you.\n\nRules:\n(a) You can make one guess at each trial.\n(b) You win when you guess the target word.\n(c) You lose when you cannot guess it in $N$ tries.\n\nEnd conditions:\n(i) You guess the start word\n(ii) You run out of tries\n\n\nAfter each trial you will get a new hint from the other player which starts with CLUE.\n\noutput format:\nMake your guesses by just saying the word using the following form: $SEEKER_PROMPT_WORD$: <a word>\n\n\nLet us start.\nADHERE TO THE RULES!!!",

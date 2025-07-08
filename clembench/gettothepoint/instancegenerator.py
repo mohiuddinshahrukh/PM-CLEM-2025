@@ -53,6 +53,7 @@ class GetToThePointGameInstanceGenerator(GameInstanceGenerator):
                 instance['target_word'] = target_word
                 instance['similarity'] = similarity
                 instance['current_sentence_fragment'] = start_word
+                instance['game_regex'] = self.configurations.get('game_regex', {})
 
 
 if __name__ == '__main__':

@@ -14,6 +14,10 @@
     "medium",
     "hard"
   ],
+  "game_regex": {
+    "SEEKER_PROMPT_WORD": "GUESS",
+    "HELPER_PROMPT_WORD": "CLUE"
+  },
   "range_of_word_additions": 3,
   "random_seed_value": 73128361
 }
