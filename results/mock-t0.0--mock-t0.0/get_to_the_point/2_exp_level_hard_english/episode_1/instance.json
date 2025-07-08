@@ -1,0 +1,1 @@
+{"game_id": 1, "start_word": "refinery", "target_word": "extraction", "similarity": 0.3995, "current_sentence_fragment": "refinery", "game_regex": {"SEEKER_PROMPT_WORD": "GUESS", "HELPER_PROMPT_WORD": "CLUE"}}

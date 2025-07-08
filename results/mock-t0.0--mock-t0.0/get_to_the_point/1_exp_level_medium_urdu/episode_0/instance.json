@@ -1,1 +1,1 @@
-{"game_id": 0, "start_word": "شامل کیا گیا", "target_word": "بدلا", "similarity": 0.5486, "current_sentence_fragment": "شامل کیا گیا"}
+{"game_id": 0, "start_word": "بلاوجہ", "target_word": "بلاجواز", "similarity": 0.4522, "current_sentence_fragment": "بلاوجہ", "game_regex": {"SEEKER_PROMPT_WORD": "GUESS", "HELPER_PROMPT_WORD": "CLUE"}}

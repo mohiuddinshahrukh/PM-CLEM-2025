@@ -1,1 +1,1 @@
-{"game_id": 0, "start_word": "checked", "target_word": "kept", "similarity": 0.5439, "current_sentence_fragment": "checked"}
+{"game_id": 0, "start_word": "lessening", "target_word": "impediment", "similarity": 0.542, "current_sentence_fragment": "lessening", "game_regex": {"SEEKER_PROMPT_WORD": "GUESS", "HELPER_PROMPT_WORD": "CLUE"}}

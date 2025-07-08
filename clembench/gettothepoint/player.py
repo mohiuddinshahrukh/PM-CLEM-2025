@@ -15,7 +15,6 @@ class Seeker(Player):
 
     def _custom_response(self, context: Dict) -> str:
         guess_word = self.english_seeker_guesses.pop(0)
-        print("CODE CAME HERE: ", guess_word)
         return guess_word
         # return f'{self.configurations["SEEKER_PROMPT_WORD"]}criminals'
 
@@ -29,7 +28,6 @@ class Helper(Player):
 
     def _custom_response(self, context: Dict) -> str:
         clue_sentence = self.english_helper_clues.pop(0)
-        print("CODE CAME HERE: ", clue_sentence)
         self.current_sentence_fragment += f' {clue_sentence}'
         return self.current_sentence_fragment
         # return f'{self.configurations["HELPER_PROMPT_WORD"]}police loves catching'

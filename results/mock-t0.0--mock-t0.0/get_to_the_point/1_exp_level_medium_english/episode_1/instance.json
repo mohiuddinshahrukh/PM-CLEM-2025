@@ -1,1 +1,1 @@
-{"game_id": 1, "start_word": "originally", "target_word": "contained", "similarity": 0.5499, "current_sentence_fragment": "originally"}
+{"game_id": 1, "start_word": "arithmetic", "target_word": "equation", "similarity": 0.5495, "current_sentence_fragment": "arithmetic", "game_regex": {"SEEKER_PROMPT_WORD": "GUESS", "HELPER_PROMPT_WORD": "CLUE"}}

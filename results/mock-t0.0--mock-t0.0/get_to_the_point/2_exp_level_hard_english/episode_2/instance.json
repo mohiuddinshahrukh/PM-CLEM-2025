@@ -1,0 +1,1 @@
+{"game_id": 2, "start_word": "soccer", "target_word": "years", "similarity": 0.3994, "current_sentence_fragment": "soccer", "game_regex": {"SEEKER_PROMPT_WORD": "GUESS", "HELPER_PROMPT_WORD": "CLUE"}}

@@ -1,1 +1,1 @@
-{"game_id": 1, "start_word": "محاصرہ", "target_word": "بغاوت", "similarity": 0.5489, "current_sentence_fragment": "محاصرہ"}
+{"game_id": 1, "start_word": "میںکرپشن", "target_word": "نااہلیوں", "similarity": 0.5153, "current_sentence_fragment": "میںکرپشن", "game_regex": {"SEEKER_PROMPT_WORD": "GUESS", "HELPER_PROMPT_WORD": "CLUE"}}

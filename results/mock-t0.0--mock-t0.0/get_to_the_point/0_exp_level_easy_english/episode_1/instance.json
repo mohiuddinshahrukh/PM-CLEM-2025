@@ -1,0 +1,1 @@
+{"game_id": 1, "start_word": "kidney", "target_word": "spleen", "similarity": 0.6376, "current_sentence_fragment": "kidney", "game_regex": {"SEEKER_PROMPT_WORD": "GUESS", "HELPER_PROMPT_WORD": "CLUE"}}

@@ -1,1 +1,1 @@
-{"game_id": 2, "start_word": "نجی طور پر", "target_word": "باخبر", "similarity": 0.5486, "current_sentence_fragment": "نجی طور پر"}
+{"game_id": 2, "start_word": "گیند", "target_word": "باؤلرز", "similarity": 0.4592, "current_sentence_fragment": "گیند", "game_regex": {"SEEKER_PROMPT_WORD": "GUESS", "HELPER_PROMPT_WORD": "CLUE"}}
