@@ -1,13 +1,7 @@
 import logging
-import random
-from abc import ABC
-import json
-
 from clemcore.clemgame import Player
 from clemcore.backends import Model
-from typing import List, Dict
-from clembench.gettothepoint.utils.file_loader import load_json_file
-from clembench.gettothepoint.public.config_file_path import file_path
+from typing import Dict
 
 logger = logging.getLogger(__name__)
 
@@ -16,18 +10,26 @@ class Seeker(Player):
     def __init__(self, model: Model, name: str):
         super().__init__(model, name)
 
-        self.configurations = load_json_file(file_path)
+        self.english_seeker_guesses = ['prisoners', 'thieves', 'criminals']
+        self.urdu_seeker_guesses = []
 
     def _custom_response(self, context: Dict) -> str:
-        print("CODE CAME HERE SEEKER: ", context)
-        return f'{self.configurations["SEEKER_PROMPT_WORD"]}criminals'
+        guess_word = self.english_seeker_guesses.pop(0)
+        print("CODE CAME HERE: ", guess_word)
+        return guess_word
+        # return f'{self.configurations["SEEKER_PROMPT_WORD"]}criminals'
 
 
 class Helper(Player):
     def __init__(self, model: Model, name: str):
         super().__init__(model, name)
-        self.configurations = load_json_file(file_path)
+        self.current_sentence_fragment = ""
+        self.english_helper_clues = ['police', 'loves', 'catching', 'escaping']
+        self.urdu_helper_clues = []
 
     def _custom_response(self, context: Dict) -> str:
-        print("CODE CAME HERE HELPER: ", context)
-        return f'{self.configurations["HELPER_PROMPT_WORD"]}police loves catching'
+        clue_sentence = self.english_helper_clues.pop(0)
+        print("CODE CAME HERE: ", clue_sentence)
+        self.current_sentence_fragment += f' {clue_sentence}'
+        return self.current_sentence_fragment
+        # return f'{self.configurations["HELPER_PROMPT_WORD"]}police loves catching'

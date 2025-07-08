@@ -1,7 +1,7 @@
 {
   "n_instances": 3,
   "n_experiments": 3,
-  "maximum_seeker_guesses": 7,
+  "maximum_seeker_guesses": 3,
   "SEEKER_PROMPT_WORD": "GUESS",
   "HELPER_PROMPT_WORD": "CLUE",
   "$TARGET_WORD$": "'$TARGET_WORD$'",
