@@ -112,7 +112,7 @@ class GetToThePoint(DialogueGameMaster):
             if len(content_tokens) != 1:
                 msg = "Seeker guess must be exactly one word"
                 self.log_to_self(msg, "abort game")
-                raise ParseError(msg)
+                raise GameError(msg)
 
     def _parse_response(self, player: Player, response: str) -> str:
         response = response.strip().lower()
@@ -130,28 +130,37 @@ class GetToThePoint(DialogueGameMaster):
 
         return response
 
-    def _advance_game(self, player: Player, parsed_response: str):
-        if self.current_round > self.state.maximum_seeker_guesses - 1:  # zero-based
-            raise RuleViolationError(f"max rounds ({self.state.maximum_seeker_guesses}) reached")
+    def _handle_helper_response(self, response: str):
+        # Check for target word reveal
+        if self.target_word.lower() in response.lower():
+            msg = "Target word revealed in sentence fragment"
+            self.log_to_self(f"invalid format: {msg}", "abort game")
+            raise RuleViolationError(msg)
 
-        # Target word revealed by HELPER
-        if player == self.helper_player and self.target_word in parsed_response:
-            self.log_to_self("invalid format: TARGET word revealed in sentence fragment", "abort game")
-            raise RuleViolationError("Target word revealed to seeker")
+        # Save the clue fragment (with leading space for context)
+        self.current_sentence_fragment = f" {response}"
+        self.set_context_for(self.seeker_player, self.current_sentence_fragment)
+
+    def _handle_seeker_response(self, response: str):
+        self.state.last_seeker_guess = response
+
+        if self.state.target_word.lower() in response.lower():
+            self.log_to_self("correct guess", "end game")
+            self.state.success = True
+        else:
+            self.set_context_for(self.helper_player, self.state.last_seeker_guess)
+
+    def _advance_game(self, player: Player, parsed_response: str):
+        if self.current_round >= self.state.maximum_seeker_guesses:
+            raise RuleViolationError(
+                f"Maximum rounds ({self.state.maximum_seeker_guesses}) reached"
+            )
 
         if player == self.helper_player:
-            self.current_sentence_fragment = f' {parsed_response}'
-            self.set_context_for(self.seeker_player, self.current_sentence_fragment)
+            self._handle_helper_response(parsed_response)
 
-        if player == self.seeker_player:
-
-            self.state.last_seeker_guess = parsed_response
-            if self.state.target_word.lower() in self.state.last_seeker_guess.lower():
-                self.log_to_self("correct guess", "end game")
-                self.state.success = True
-            else:
-                self.state.last_seeker_guess = parsed_response
-                self.set_context_for(self.helper_player, self.state.last_seeker_guess)
+        elif player == self.seeker_player:
+            self._handle_seeker_response(parsed_response)
 
     def _does_game_proceed(self):
         return not (self.state.aborted or self.state.failure or self.state.success)
