@@ -10,8 +10,8 @@ This repo contains the code for playing the game (human-human or AI-human), incl
 ## 🧩 Game Overview
 
 * **Goal**: Help your teammate guess the *target* word starting from a *start* word by giving indirect but meaningful clues.
-* **Players**: 2+ (can be played with humans or bots).
-* **Levels**: Pairs are categorized by conceptual similarity (low / medium / high).
+* **Players**: 2 (can be played with humans or bots).
+* **Levels**: Pairs are categorized by conceptual similarity (easy / medium / hard).
 * **Framework**: Built on top of Clembench’s dialogue-game architecture for easy extensibility.
 
 ---
@@ -20,7 +20,7 @@ This repo contains the code for playing the game (human-human or AI-human), incl
 
 1. Choose a **start** and **target** word.
 2. The *Seeker* must reach the target by guessing intermediate words.
-3. The *Guide* gives clues after each guess, but can't say the start or target directly.
+3. The *Helper* gives clues after each guess, but can't say the start or target directly.
 4. The round ends when the target is guessed (success) or the maximum number of turns runs out (failure).
 5. Scoring rewards fewer hints and closer semantic moves.
 
@@ -40,7 +40,7 @@ Example:
 ## 📦 Features
 
 * Predefined word pairs with similarity scores
-* Low, medium, high conceptual link categories
+* Low, medium, haard conceptual link categories
 * Modular game-master and player architecture
 * Supports human-human and AI-human modes
 * Easily extensible with new clue strategies
@@ -79,26 +79,7 @@ Example:
 
 ## 💻 Usage
 
-Run a basic game:
-
-```bash
-python main.py
-```
-
-Or run in interactive mode:
-
-```bash
-python main.py --interactive
-```
-
-Example of importing in Python:
-
-```python
-from gamemaster import DialogueGameMaster
-master = DialogueGameMaster(word_pairs)
-master.play()
-```
-
+Run a basic game: Read -> [Clembench framework](https://github.com/clembench/clembench)
 ---
 
 ## 🛠️ Customization
