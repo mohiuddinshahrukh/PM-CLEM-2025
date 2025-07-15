@@ -1,7 +1,7 @@
 # Get to the Point
 # Developed by Shahrukh Mohiuddin & Uday Bhaskar
 
-**Get to the Point** is a cooperative word-association game inspired by the Clembench framework. Players take turns guiding each other from a starting word to a target word by giving clues—without mentioning either word directly!
+**Get to the Point** is a cooperative word-association game inspired by the Clembench framework. Helper players take turns guiding the _Seeker_ in getting from a _starting_ word to a **target** word by giving a fixed number of clues. Obviously, without mentioning the **target** word directly!
 
 This repo contains the code for playing the game (human-human or AI-human), including customizable game-master logic, player strategies, and evaluation.
 
