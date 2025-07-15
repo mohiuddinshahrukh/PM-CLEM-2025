@@ -1,9 +1,7 @@
 from dataclasses import dataclass
-from typing import Dict, Tuple, List, Union
+from typing import Dict, List
 import logging
-import os
 import numpy as np
-import json
 
 from clemcore.backends import Model, CustomResponseModel, ModelSpec
 from clemcore.clemgame import (GameSpec, GameMaster, GameBenchmark, Player, DialogueGameMaster, GameScorer,
@@ -50,19 +48,25 @@ class GetToThePoint(DialogueGameMaster):
         self.start_word = game_instance['start_word']
         self.initial_prompt_seeker = self.experiment['initial_prompt_seeker']
         self.initial_prompt_helper = self.experiment['initial_prompt_helper']
-
         self.maximum_seeker_guesses = self.experiment['maximum_seeker_guesses']
-        self.range_of_word_additions = self.configurations['range_of_word_additions']
 
+        # REGEX
+        self.range_of_word_additions = self.configurations['game_regex']['range_of_word_additions']
+        self.clue_word_regex: str = self.configurations['game_regex']['HELPER_PROMPT_WORD'].lower()
+        self.guess_word_regex: str = self.configurations['game_regex']['SEEKER_PROMPT_WORD'].lower()
+
+        # Replacement of variables in prompts
         self.initial_prompt_helper = self.initial_prompt_helper.replace('$START_WORD$', self.start_word).replace(
             '$TARGET_WORD$', self.target_word).replace('$N$', str(self.maximum_seeker_guesses)).replace(
-            '$HELPER_PROMPT_WORD$', self.configurations['HELPER_PROMPT_WORD'])
+            '$HELPER_PROMPT_WORD$', self.configurations['game_regex']['HELPER_PROMPT_WORD'])
 
         self.initial_prompt_seeker = self.initial_prompt_seeker.replace('$N$',
                                                                         str(self.maximum_seeker_guesses)).replace(
-            '$SEEKER_PROMPT_WORD$', self.configurations['SEEKER_PROMPT_WORD'])
+            '$SEEKER_PROMPT_WORD$', self.configurations['game_regex']['SEEKER_PROMPT_WORD'])
 
         self.current_sentence_fragment = game_instance['current_sentence_fragment']
+
+        # MODEL assignment
         self.helper_player = Helper(self.player_models[0], 'Helper')
         self.seeker_player = Seeker(self.player_models[1], 'Seeker')
 
@@ -71,6 +75,7 @@ class GetToThePoint(DialogueGameMaster):
 
         self.add_player(self.seeker_player, initial_prompt=self.initial_prompt_seeker)
 
+        # GAME_STATE setup
         self.state = GameState(start_word=self.start_word, target_word=self.target_word,
                                initial_prompt_seeker=self.initial_prompt_seeker,
                                initial_prompt_helper=self.initial_prompt_helper,
@@ -78,28 +83,61 @@ class GetToThePoint(DialogueGameMaster):
                                range_of_word_additions=self.range_of_word_additions,
                                current_sentence_fragment=self.current_sentence_fragment, last_seeker_guess='')
 
-    def _parse_response(self, player: Player, response: str) -> str:
-        response = response.lower()
-        # Here we need to implement the grammar stuff and all and see if the response is correct or not
-        # if 'clue:' or 'guess:' in response:
-        #     response = response.replace('clue:', '').replace('guess:', '')
+    def _ensure_correct_prefix(self, player: Player, response: str):
+        if player == self.helper_player and not response.startswith(self.clue_word_regex):
+            self.log_to_self(f"Helper clue is missing the tag: {self.clue_word_regex}", "abort game")
+            raise ParseError(f"Helper clue is missing the tag: {self.clue_word_regex}")
+
+        if player == self.seeker_player and not response.startswith(self.guess_word_regex):
+            self.log_to_self(f"Seeker guess is missing the tag: {self.guess_word_regex}", "abort game")
+            raise ParseError(f"Seeker guess is missing the tag: {self.guess_word_regex}")
+
+    def _validate_word_count(self, player: Player, response: str):
+        tokens = response.strip().split()
+
+        # Remove the prefix (CLUE: or GUESS:)
+        content_tokens = tokens[1:]
+
         if player == self.helper_player:
-            # if self.start_word not in response:
-            #     self.log_to_self("invalid format: START word not used in sentence fragment", "abort game")
-            #     raise ParseError("The sentence provided by the helper doesn't contain the starting word")
-            if self.target_word in response:
-                self.log_to_self("invalid format: TARGET word revealed in sentence fragment", "abort game")
-                raise ParseError("Target word revealed to seeker")
+            length_of_words_added_by_helper = len(content_tokens) - 1
+            if length_of_words_added_by_helper > self.range_of_word_additions:
+                msg = (
+                    f"Helper added {length_of_words_added_by_helper} words. "
+                    f"Allowed: {self.range_of_word_additions}"
+                )
+                self.log_to_self(msg, "abort game")
+                raise GameError(msg)
 
         if player == self.seeker_player:
-            # if len(response.split(" ")) > 1:
-            #     self.log_to_self("invalid format: Seeker guess contains more than one word", "abort game")
-            #     raise ParseError("Seeker response contains more than 1 word")
-            pass
+            if len(content_tokens) != 1:
+                msg = "Seeker guess must be exactly one word"
+                self.log_to_self(msg, "abort game")
+                raise ParseError(msg)
+
+    def _parse_response(self, player: Player, response: str) -> str:
+        response = response.strip().lower()
+
+        # Human players don't need to write the prefix themselves
+        if player.model.get_name() == 'human':
+            prefix = self.guess_word_regex if player == self.seeker_player else self.clue_word_regex
+            response = f'{prefix} {response}'
+
+        # Check the prefix validity
+        self._ensure_correct_prefix(player, response)
+
+        # Enforce word-count constraints
+        self._validate_word_count(player, response)
 
         return response
 
     def _advance_game(self, player: Player, parsed_response: str):
+        if self.current_round > self.state.maximum_seeker_guesses - 1:  # zero-based
+            raise RuleViolationError(f"max rounds ({self.state.maximum_seeker_guesses}) reached")
+
+        # Target word revealed by HELPER
+        if player == self.helper_player and self.target_word in parsed_response:
+            self.log_to_self("invalid format: TARGET word revealed in sentence fragment", "abort game")
+            raise RuleViolationError("Target word revealed to seeker")
 
         if player == self.helper_player:
             self.current_sentence_fragment = f' {parsed_response}'
@@ -114,9 +152,6 @@ class GetToThePoint(DialogueGameMaster):
             else:
                 self.state.last_seeker_guess = parsed_response
                 self.set_context_for(self.helper_player, self.state.last_seeker_guess)
-
-        if self.current_round == self.state.maximum_seeker_guesses - 1:  # zero-based
-            raise RuleViolationError(f"max rounds ({self.state.maximum_seeker_guesses}) reached")
 
     def _does_game_proceed(self):
         return not (self.state.aborted or self.state.failure or self.state.success)

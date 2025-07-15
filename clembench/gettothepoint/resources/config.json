@@ -2,22 +2,20 @@
   "n_instances": 3,
   "n_experiments": 3,
   "maximum_seeker_guesses": 3,
-  "SEEKER_PROMPT_WORD": "GUESS",
-  "HELPER_PROMPT_WORD": "CLUE",
   "$TARGET_WORD$": "'$TARGET_WORD$'",
   "$HELPER_PROMPT_WORD$": "$HELPER_PROMPT_WORD$",
   "$SEEKER_PROMPT_WORD$": "$SEEKER_PROMPT_WORD$",
   "language": "english",
   "game_name": "get to the point",
+  "random_seed_value": 73128361,
   "levels": [
     "easy",
     "medium",
     "hard"
   ],
   "game_regex": {
-    "SEEKER_PROMPT_WORD": "GUESS",
-    "HELPER_PROMPT_WORD": "CLUE"
-  },
-  "range_of_word_additions": 3,
-  "random_seed_value": 73128361
+    "SEEKER_PROMPT_WORD": "GUESS:",
+    "HELPER_PROMPT_WORD": "CLUE:",
+    "range_of_word_additions": 3
+  }
 }

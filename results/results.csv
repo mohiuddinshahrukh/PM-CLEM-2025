@@ -1,4 +1,5 @@
 ,"-, clemscore","all, Average % Played","all, Average Quality Score","get_to_the_point, % Played","get_to_the_point, Quality Score","get_to_the_point, Quality Score (std)"
+gemma-3-27b-t0.0--human-t0.0,77.78,100.0,77.78,100.0,77.78,36.32
 gpt-3.5-turbo-0125-t0.0--gpt-3.5-turbo-0125-t0.0,33.34,66.67,50.0,66.67,50.0,70.71
 gpt-3.5-turbo-1106-t0.0--gpt-3.5-turbo-1106-t0.0,66.67,66.67,100.0,66.67,100.0,0.0
 gpt-4-0125-preview-t0.0--gpt-4-0125-preview-t0.0,11.11,100.0,11.11,100.0,11.11,19.25

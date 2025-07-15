@@ -31,6 +31,7 @@ class GetToThePointGameInstanceGenerator(GameInstanceGenerator):
             experiment['initial_prompt_seeker'] = prompt_seeker
             experiment['initial_prompt_helper'] = prompt_helper
             experiment['maximum_seeker_guesses'] = self.configurations['maximum_seeker_guesses']
+            experiment['game_regex'] = self.configurations.get('game_regex', {})
 
             word_pairs = word_data.get(level, []).copy()
             if len(word_pairs) < self.configurations['n_instances']:
@@ -53,7 +54,6 @@ class GetToThePointGameInstanceGenerator(GameInstanceGenerator):
                 instance['target_word'] = target_word
                 instance['similarity'] = similarity
                 instance['current_sentence_fragment'] = start_word
-                instance['game_regex'] = self.configurations.get('game_regex', {})
 
 
 if __name__ == '__main__':
