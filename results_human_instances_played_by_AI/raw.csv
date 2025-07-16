@@ -1,0 +1,181 @@
+,game,model,experiment,episode,metric,value
+0,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_0,Request Count,4.0
+1,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_0,Parsed Request Count,4.0
+2,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_0,Violated Request Count,0.0
+3,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_0,Request Success Ratio,1.0
+4,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_0,Aborted,0.0
+5,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_0,Lose,0.0
+6,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_0,Success,1.0
+7,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_0,Main Score,50.0
+8,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_1,Request Count,2.0
+9,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_1,Parsed Request Count,2.0
+10,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_1,Violated Request Count,0.0
+11,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_1,Request Success Ratio,1.0
+12,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_1,Aborted,0.0
+13,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_1,Lose,0.0
+14,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_1,Success,1.0
+15,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_1,Main Score,100.0
+16,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_2,Request Count,4.0
+17,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_2,Parsed Request Count,4.0
+18,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_2,Violated Request Count,0.0
+19,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_2,Request Success Ratio,1.0
+20,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_2,Aborted,0.0
+21,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_2,Lose,0.0
+22,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_2,Success,1.0
+23,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_2,Main Score,50.0
+24,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_3,Request Count,4.0
+25,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_3,Parsed Request Count,4.0
+26,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_3,Violated Request Count,0.0
+27,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_3,Request Success Ratio,1.0
+28,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_3,Aborted,0.0
+29,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_3,Lose,0.0
+30,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_3,Success,1.0
+31,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_3,Main Score,50.0
+32,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_4,Request Count,4.0
+33,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_4,Parsed Request Count,4.0
+34,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_4,Violated Request Count,0.0
+35,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_4,Request Success Ratio,1.0
+36,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_4,Aborted,0.0
+37,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_4,Lose,0.0
+38,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_4,Success,1.0
+39,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_4,Main Score,50.0
+40,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_5,Request Count,3.0
+41,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_5,Parsed Request Count,3.0
+42,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_5,Violated Request Count,0.0
+43,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_5,Request Success Ratio,1.0
+44,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_5,Aborted,0.0
+45,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_5,Lose,1.0
+46,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_5,Success,0.0
+47,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_5,Main Score,0.0
+48,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_6,Request Count,11.0
+49,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_6,Parsed Request Count,11.0
+50,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_6,Violated Request Count,0.0
+51,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_6,Request Success Ratio,1.0
+52,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_6,Aborted,0.0
+53,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_6,Lose,1.0
+54,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_6,Success,0.0
+55,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_6,Main Score,0.0
+56,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_7,Request Count,11.0
+57,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_7,Parsed Request Count,11.0
+58,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_7,Violated Request Count,0.0
+59,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_7,Request Success Ratio,1.0
+60,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_7,Aborted,0.0
+61,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_7,Lose,1.0
+62,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_7,Success,0.0
+63,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_7,Main Score,0.0
+64,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_8,Request Count,2.0
+65,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_8,Parsed Request Count,2.0
+66,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_8,Violated Request Count,0.0
+67,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_8,Request Success Ratio,1.0
+68,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_8,Aborted,0.0
+69,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_8,Lose,0.0
+70,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_8,Success,1.0
+71,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_8,Main Score,100.0
+72,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_9,Request Count,10.0
+73,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_9,Parsed Request Count,10.0
+74,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_9,Violated Request Count,0.0
+75,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_9,Request Success Ratio,1.0
+76,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_9,Aborted,0.0
+77,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_9,Lose,0.0
+78,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_9,Success,1.0
+79,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_9,Main Score,20.0
+80,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_0,Request Count,8.0
+81,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_0,Parsed Request Count,8.0
+82,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_0,Violated Request Count,0.0
+83,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_0,Request Success Ratio,1.0
+84,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_0,Aborted,0.0
+85,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_0,Lose,0.0
+86,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_0,Success,1.0
+87,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_0,Main Score,25.0
+88,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_1,Request Count,6.0
+89,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_1,Parsed Request Count,6.0
+90,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_1,Violated Request Count,0.0
+91,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_1,Request Success Ratio,1.0
+92,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_1,Aborted,0.0
+93,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_1,Lose,0.0
+94,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_1,Success,1.0
+95,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_1,Main Score,33.333333333333336
+96,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_2,Request Count,6.0
+97,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_2,Parsed Request Count,6.0
+98,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_2,Violated Request Count,0.0
+99,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_2,Request Success Ratio,1.0
+100,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_2,Aborted,0.0
+101,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_2,Lose,0.0
+102,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_2,Success,1.0
+103,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_2,Main Score,33.333333333333336
+104,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_3,Request Count,9.0
+105,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_3,Parsed Request Count,9.0
+106,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_3,Violated Request Count,0.0
+107,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_3,Request Success Ratio,1.0
+108,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_3,Aborted,0.0
+109,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_3,Lose,1.0
+110,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_3,Success,0.0
+111,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_3,Main Score,0.0
+112,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_4,Request Count,5.0
+113,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_4,Parsed Request Count,5.0
+114,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_4,Violated Request Count,0.0
+115,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_4,Request Success Ratio,1.0
+116,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_4,Aborted,0.0
+117,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_4,Lose,1.0
+118,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_4,Success,0.0
+119,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_4,Main Score,0.0
+120,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_5,Request Count,8.0
+121,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_5,Parsed Request Count,8.0
+122,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_5,Violated Request Count,0.0
+123,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_5,Request Success Ratio,1.0
+124,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_5,Aborted,0.0
+125,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_5,Lose,0.0
+126,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_5,Success,1.0
+127,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_5,Main Score,25.0
+128,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_6,Request Count,4.0
+129,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_6,Parsed Request Count,4.0
+130,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_6,Violated Request Count,0.0
+131,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_6,Request Success Ratio,1.0
+132,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_6,Aborted,0.0
+133,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_6,Lose,0.0
+134,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_6,Success,1.0
+135,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_6,Main Score,50.0
+136,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_7,Request Count,11.0
+137,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_7,Parsed Request Count,11.0
+138,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_7,Violated Request Count,0.0
+139,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_7,Request Success Ratio,1.0
+140,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_7,Aborted,0.0
+141,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_7,Lose,1.0
+142,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_7,Success,0.0
+143,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_7,Main Score,0.0
+144,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_8,Request Count,11.0
+145,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_8,Parsed Request Count,11.0
+146,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_8,Violated Request Count,0.0
+147,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_8,Request Success Ratio,1.0
+148,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_8,Aborted,0.0
+149,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_8,Lose,1.0
+150,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_8,Success,0.0
+151,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_8,Main Score,0.0
+152,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_9,Request Count,3.0
+153,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_9,Parsed Request Count,3.0
+154,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_9,Violated Request Count,0.0
+155,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_9,Request Success Ratio,1.0
+156,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_9,Aborted,0.0
+157,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_9,Lose,1.0
+158,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_9,Success,0.0
+159,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_9,Main Score,0.0
+160,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_0,Played,1.0
+161,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_1,Played,1.0
+162,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_2,Played,1.0
+163,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_3,Played,1.0
+164,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_4,Played,1.0
+165,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_5,Played,1.0
+166,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_6,Played,1.0
+167,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_7,Played,1.0
+168,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_8,Played,1.0
+169,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,0_exp_level_easy_english,episode_9,Played,1.0
+170,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_0,Played,1.0
+171,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_1,Played,1.0
+172,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_2,Played,1.0
+173,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_3,Played,1.0
+174,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_4,Played,1.0
+175,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_5,Played,1.0
+176,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_6,Played,1.0
+177,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_7,Played,1.0
+178,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_8,Played,1.0
+179,get_to_the_point,gemma-3-27b-t0.0--gemma-3-27b-t0.0,1_exp_level_hard_english,episode_9,Played,1.0
