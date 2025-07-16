@@ -28,6 +28,7 @@ class GetToThePointGameInstanceGenerator(GameInstanceGenerator):
 
         for level in self.configurations['levels']:
             experiment = self.add_experiment(f'exp_level_{level}_{self.language}')
+            experiment['language'] = self.language
             experiment['initial_prompt_seeker'] = prompt_seeker
             experiment['initial_prompt_helper'] = prompt_helper
             experiment['maximum_seeker_guesses'] = self.configurations['maximum_seeker_guesses']

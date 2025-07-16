@@ -1,1 +1,232 @@
-{"meta": {"game_name": "get_to_the_point", "experiment_name": "exp_level_easy_english", "game_id": 0, "dialogue_pair": "gemma-3-27b-t0.0--gemma-3-27b-t0.0", "clem_version": "3.1.1"}, "players": {"GM": {"game_role": "Game Master", "model_name": "programmatic"}, "Player 1": {"game_role": "Helper", "model_name": "gemma-3-27b"}, "Player 2": {"game_role": "Seeker", "model_name": "gemma-3-27b"}}, "turns": [[{"from": "GM", "to": "Player 1", "timestamp": "2025-07-16T00:10:23.000181", "action": {"type": "send message", "content": "You are playing a collaborative word guessing game in which you have to make a clever sentence that leads to a target word for another player to guess.\n\nRules:\n(a) You have to reply in the form: CLUE: <start word + 3 words>. Guesses from the other player will start with GUESS.\n(b) You cannot use the target word itself in your clever sentence.\n\nEnd conditions:\n(i) If you use the target word in your description, then you lose.\n(ii) If the other player can guess the target word in 3 tries, you both win.\n\nLet us start.\n\nThis is the target word that you need to cleverly make the other guess:\neyes\n\nThis is the start word that you need to add your words to:\nmind\n\nImportant: You are under time pressure, give short descriptions that are to the point!\nADHERE TO THE RULES!!!\n", "label": "initial prompt"}}, {"from": "GM", "to": "Player 1", "timestamp": "2025-07-16T00:10:23.000181", "action": {"type": "send message", "content": "mind", "label": "context"}}, {"from": "Player 1", "to": "GM", "timestamp": "2025-07-16T00:10:23.427795", "action": {"type": "get message", "content": "CLUE: mind sees everything.", "label": "response"}}, {"from": "GM", "to": "Player 2", "timestamp": "2025-07-16T00:10:23.427795", "action": {"type": "send message", "content": "You are playing a collaborative word guessing game in which you have to guess a target word that another player describes to you.\n\nRules:\n(a) You can make one guess at each trial.\n(b) You win when you guess the target word.\n(c) You lose when you cannot guess it in 3 tries.\n\nEnd conditions:\n(i) You guess the start word\n(ii) You run out of tries\n\n\nAfter each trial you will get a new hint from the other player which starts with CLUE.\n\noutput format:\nMake your guesses by just saying the word using the following form: GUESS: <a word>\n\n\nLet us start.\nADHERE TO THE RULES!!!", "label": "initial prompt"}}, {"from": "GM", "to": "Player 2", "timestamp": "2025-07-16T00:10:23.427795", "action": {"type": "send message", "content": " clue: mind sees everything.", "label": "context"}}, {"from": "Player 2", "to": "GM", "timestamp": "2025-07-16T00:10:23.716165", "action": {"type": "get message", "content": "GUESS: EYE", "label": "response"}}], [{"from": "GM", "to": "Player 1", "timestamp": "2025-07-16T00:10:23.717163", "action": {"type": "send message", "content": "guess: eye", "label": "context"}}, {"from": "Player 1", "to": "GM", "timestamp": "2025-07-16T00:10:24.051128", "action": {"type": "get message", "content": "CLUE: mind holds windows.", "label": "response"}}, {"from": "GM", "to": "Player 2", "timestamp": "2025-07-16T00:10:24.052128", "action": {"type": "send message", "content": " clue: mind holds windows.", "label": "context"}}, {"from": "Player 2", "to": "GM", "timestamp": "2025-07-16T00:10:24.312411", "action": {"type": "get message", "content": "GUESS: BRAIN", "label": "response"}}], [{"from": "GM", "to": "Player 1", "timestamp": "2025-07-16T00:10:24.312411", "action": {"type": "send message", "content": "guess: brain", "label": "context"}}, {"from": "Player 1", "to": "GM", "timestamp": "2025-07-16T00:10:24.687157", "action": {"type": "get message", "content": "CLUE: mind needs paired organs.", "label": "response"}}, {"from": "GM", "to": "Player 2", "timestamp": "2025-07-16T00:10:24.687157", "action": {"type": "send message", "content": " clue: mind needs paired organs.", "label": "context"}}, {"from": "Player 2", "to": "GM", "timestamp": "2025-07-16T00:10:24.982539", "action": {"type": "get message", "content": "GUESS: LUNGS", "label": "response"}}], [{"from": "GM", "to": "Player 1", "timestamp": "2025-07-16T00:10:24.982539", "action": {"type": "send message", "content": "guess: lungs", "label": "context"}}, {"from": "Player 1", "to": "GM", "timestamp": "2025-07-16T00:10:25.674578", "action": {"type": "get message", "content": "CLUE: mind reflects perception. \n\nYou are running out of tries!", "label": "response"}}, {"from": "GM", "to": "GM", "timestamp": "2025-07-16T00:10:25.674578", "action": {"type": "Helper added 8 words. Allowed: 3", "content": "abort game"}}, {"from": "GM", "to": "GM", "timestamp": "2025-07-16T00:10:25.674578", "action": {"type": "Helper added 8 words. Allowed: 3", "content": "failed game"}}]], "Aborted": 0, "Lose": 1, "Success": 0, "Request Count": [2, 2, 2, 1], "Violated Request Count": [0, 0, 0, 0], "Parsed Request Count": [2, 2, 2, 1]}
+{
+    "meta": {
+        "game_name": "get_to_the_point",
+        "experiment_name": "exp_level_easy_english",
+        "game_id": 0,
+        "dialogue_pair": "gemma-3-27b-t0.0--gemma-3-27b-t0.0",
+        "clem_version": "3.1.1"
+    },
+    "players": {
+        "GM": {
+            "game_role": "Game Master",
+            "model_name": "programmatic"
+        },
+        "Player 1": {
+            "game_role": "Helper",
+            "model_name": "gemma-3-27b"
+        },
+        "Player 2": {
+            "game_role": "Seeker",
+            "model_name": "gemma-3-27b"
+        }
+    },
+    "turns": [
+        [
+            {
+                "from": "GM",
+                "to": "Player 1",
+                "timestamp": "2025-07-16T17:18:03.317303",
+                "action": {
+                    "type": "send message",
+                    "content": "You are playing a collaborative word guessing game in which you have to make a clever sentence that leads to a target word for another player to guess.\n\nRules:\n(a) You have to reply in the form: CLUE: <start word + 3 words>. Guesses from the other player will start with GUESS.\n(b) You cannot use the target word itself in your clever sentence.\n\nEnd conditions:\n(i) If you use the target word in your description, then you lose.\n(ii) If the other player can guess the target word in 3 tries, you both win.\n\nLet us start.\n\nThis is the target word that you need to cleverly make the other guess:\neyes\n\nThis is the start word that you need to add your words to:\nmind\n\nImportant: You are under time pressure, give short descriptions that are to the point!\nADHERE TO THE RULES!!!\n",
+                    "label": "initial prompt"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "Player 1",
+                "timestamp": "2025-07-16T17:18:03.317303",
+                "action": {
+                    "type": "send message",
+                    "content": "mind",
+                    "label": "context"
+                }
+            },
+            {
+                "from": "Player 1",
+                "to": "GM",
+                "timestamp": "2025-07-16T17:18:03.725522",
+                "action": {
+                    "type": "get message",
+                    "content": "CLUE: mind sees everything.",
+                    "label": "response"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "Player 2",
+                "timestamp": "2025-07-16T17:18:03.725522",
+                "action": {
+                    "type": "send message",
+                    "content": "You are playing a collaborative word guessing game in which you have to guess a target word that another player describes to you.\n\nRules:\n(a) You can make one guess at each trial.\n(b) You win when you guess the target word.\n(c) You lose when you cannot guess it in 3 tries.\n\nEnd conditions:\n(i) You guess the start word\n(ii) You run out of tries\n\n\nAfter each trial you will get a new hint from the other player which starts with CLUE.\n\noutput format:\nMake your guesses by just saying the word using the following form: GUESS: <a word>\n\n\nLet us start.\nADHERE TO THE RULES!!!",
+                    "label": "initial prompt"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "Player 2",
+                "timestamp": "2025-07-16T17:18:03.725522",
+                "action": {
+                    "type": "send message",
+                    "content": " clue: mind sees everything.",
+                    "label": "context"
+                }
+            },
+            {
+                "from": "Player 2",
+                "to": "GM",
+                "timestamp": "2025-07-16T17:18:04.030460",
+                "action": {
+                    "type": "get message",
+                    "content": "GUESS: EYE",
+                    "label": "response"
+                }
+            }
+        ],
+        [
+            {
+                "from": "GM",
+                "to": "Player 1",
+                "timestamp": "2025-07-16T17:18:04.030460",
+                "action": {
+                    "type": "send message",
+                    "content": "guess: eye",
+                    "label": "context"
+                }
+            },
+            {
+                "from": "Player 1",
+                "to": "GM",
+                "timestamp": "2025-07-16T17:18:04.365610",
+                "action": {
+                    "type": "get message",
+                    "content": "CLUE: mind holds windows.",
+                    "label": "response"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "Player 2",
+                "timestamp": "2025-07-16T17:18:04.366609",
+                "action": {
+                    "type": "send message",
+                    "content": " clue: mind holds windows.",
+                    "label": "context"
+                }
+            },
+            {
+                "from": "Player 2",
+                "to": "GM",
+                "timestamp": "2025-07-16T17:18:04.624152",
+                "action": {
+                    "type": "get message",
+                    "content": "GUESS: BRAIN",
+                    "label": "response"
+                }
+            }
+        ],
+        [
+            {
+                "from": "GM",
+                "to": "Player 1",
+                "timestamp": "2025-07-16T17:18:04.624152",
+                "action": {
+                    "type": "send message",
+                    "content": "guess: brain",
+                    "label": "context"
+                }
+            },
+            {
+                "from": "Player 1",
+                "to": "GM",
+                "timestamp": "2025-07-16T17:18:05.000274",
+                "action": {
+                    "type": "get message",
+                    "content": "CLUE: mind needs paired organs.",
+                    "label": "response"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "Player 2",
+                "timestamp": "2025-07-16T17:18:05.000274",
+                "action": {
+                    "type": "send message",
+                    "content": " clue: mind needs paired organs.",
+                    "label": "context"
+                }
+            },
+            {
+                "from": "Player 2",
+                "to": "GM",
+                "timestamp": "2025-07-16T17:18:05.298375",
+                "action": {
+                    "type": "get message",
+                    "content": "GUESS: LUNGS",
+                    "label": "response"
+                }
+            }
+        ],
+        [
+            {
+                "from": "GM",
+                "to": "Player 1",
+                "timestamp": "2025-07-16T17:18:05.299364",
+                "action": {
+                    "type": "send message",
+                    "content": "guess: lungs",
+                    "label": "context"
+                }
+            },
+            {
+                "from": "Player 1",
+                "to": "GM",
+                "timestamp": "2025-07-16T17:18:05.991039",
+                "action": {
+                    "type": "get message",
+                    "content": "CLUE: mind reflects perception. \n\nYou are running out of tries!",
+                    "label": "response"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "GM",
+                "timestamp": "2025-07-16T17:18:05.991039",
+                "action": {
+                    "type": "Helper added 8 words. Allowed: 3",
+                    "content": "abort game"
+                }
+            },
+            {
+                "from": "GM",
+                "to": "GM",
+                "timestamp": "2025-07-16T17:18:05.991039",
+                "action": {
+                    "type": "Helper added 8 words. Allowed: 3",
+                    "content": "failed game"
+                }
+            }
+        ]
+    ],
+    "Aborted": 0,
+    "Lose": 1,
+    "Success": 0,
+    "Request Count": [
+        2,
+        2,
+        2,
+        1
+    ],
+    "Violated Request Count": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "Parsed Request Count": [
+        2,
+        2,
+        2,
+        1
+    ]
+}

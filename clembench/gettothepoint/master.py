@@ -196,25 +196,28 @@ class GetToThePointGameScorer(GameScorer):
 
     def compute_round_score(self, round_idx, round_events: List[Dict]) -> None:
         seeker_won = False
-        # print('\nRound index: ', round_idx)
-        # print('\nRound events: ', round_events)
-        # print('\n')
-
         for event in round_events:
             if event["action"]["type"] == "correct guess":
                 seeker_won = True
             self.log_round_score(round_idx, 'Accuracy', 1 if seeker_won else 0)
 
     def compute_episode_scores(self, interactions: Dict):
+        language = self.experiment.get("language", "unknown")  # default to "en"
+
         num_rounds = len(interactions["turns"])
+        score = 0
+
         if interactions[METRIC_SUCCESS]:
-            self.log_episode_score(BENCH_SCORE, 100 / num_rounds)
+            score = 100 / num_rounds
         elif interactions[METRIC_LOSE]:
-            self.log_episode_score(BENCH_SCORE, 0)
+            score = 0
         elif interactions[METRIC_ABORTED]:
-            self.log_episode_score(BENCH_SCORE, np.nan)
+            score = np.nan
         else:
-            raise ValueError("Missing outcome value (success, failure, abort) in interactions.json")
+            raise ValueError("Missing outcome value")
+
+        # Log with language suffix
+        self.log_episode_score(f"{BENCH_SCORE}_{language}", score)
 
 
 class GetToThePointGameBenchmark(GameBenchmark):
@@ -227,23 +230,3 @@ class GetToThePointGameBenchmark(GameBenchmark):
 
     def create_game_scorer(self, experiment: Dict, game_instance: Dict) -> GameScorer:
         return GetToThePointGameScorer(self.game_name, experiment, game_instance)
-
-
-def main():
-    pass
-
-
-# select one experiment and instance
-# Need to make changes here, master shouldn't have access to instances.json file.
-
-# experiment_1 = experiments["experiments"][0]
-# game_1 = experiment_1["game_instances"][0]
-# helper_model = CustomResponseModel(ModelSpec.from_name("mock"))
-# seeker_model = CustomResponseModel(ModelSpec.from_name("programmatic"))
-# master = GetToThePoint("get_to_the_point", game_path, experiment_1, [helper_model, seeker_model])
-# master.setup(**game_1)
-# master.play()
-
-
-if __name__ == '__main__':
-    main()
